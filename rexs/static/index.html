@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e38">
+  <title>REXS · From conversation to criteria</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="REXS home"><span class="brand-mark">R</span> REXS</a><span class="top-note">A little clarity. A better apartment search.</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">START WITH THE CONVERSATION</p><h1>Tell us what<br>home looks like.</h1><p class="lede">Paste your discovery-call notes. We’ll turn the details, preferences, and possibilities into a clear search brief.</p></section>
+    <section class="input-card" aria-labelledby="notes-label">
+      <form id="brief-form">
+        <div class="card-heading"><label for="blurb" id="notes-label">What is your client looking for?</label><button type="button" class="text-button" id="example">Try an example</button></div>
+        <textarea id="blurb" name="blurb" maxlength="10000" required minlength="10" placeholder="Looking for a studio or one bedroom in Streeterville, Lakeview, or Lincoln Park. Around $2,000, flexible for the right place. Move in by October 15…" aria-describedby="notes-help"></textarea>
+        <div class="input-footer"><p id="notes-help">Their words are enough. No forms to fill out.</p><span id="char-count">0 / 10,000</span></div>
+        <div class="action-row"><span class="connection" id="connection">Checking Jev setup…</span><button class="primary" id="submit" type="submit">Create search brief <span aria-hidden="true">→</span></button></div>
+      </form>
+      <p class="privacy-note">Creating a brief sends these notes to Typesafe. Notes are kept in this page, not saved by this app.</p>
+      <p class="registry-caption" id="registry-caption">Loading your property network…</p>
+    </section>
+    <div id="status" role="status" aria-live="polite"></div>
+    <section id="results" class="hidden" aria-labelledby="result-title">
+      <div class="results-heading"><div><p class="eyebrow">THE SEARCH STARTS HERE</p><h2 id="result-title">A brief with room for nuance.</h2></div><button id="download" class="secondary" type="button">Download JSON</button></div>
+      <div id="summary" class="summary-grid"></div>
+      <section class="review-box"><h3>Keep these open</h3><p>Unclear details stay visible. They won’t silently disqualify a promising apartment.</p><ul id="review-notes"></ul></section>
+      <div class="section-heading"><h3>Preferences & priorities</h3><p>Required, preferred, and optional stay distinct.</p></div>
+      <div id="features" class="features-grid"></div>
+      <section class="property-section" aria-labelledby="property-title">
+        <div class="section-heading"><h3 id="property-title">Units for review</h3><p>Price, availability, location, and unit type are checked together. Amenities come from scoped unit, floorplan, and building evidence.</p></div>
+        <p id="property-summary" class="property-summary" role="status" aria-live="polite"></p>
+        <div id="properties" class="features-grid"></div>
+        <button id="more-properties" class="secondary hidden" type="button">Check more websites</button>
+      </section>
+      <details class="source-details"><summary>All source statements & scoring weights</summary><div id="requirements"></div></details>
+      <details class="source-details"><summary>Structured search JSON</summary><pre id="json"></pre></details>
+      <p class="result-note">Review leads passed the supported primary gates, but total recurring cost and requested-date pricing still need verification. Other preferences only change their order.</p>
+    </section>
+    <section class="how-it-works"><div><span>01</span><h3>Start naturally</h3><p>Your call notes, exactly as you collected them.</p></div><div><span>02</span><h3>Find the meaning</h3><p>Jev helps separate must-haves from nice-to-haves.</p></div><div><span>03</span><h3>Keep possibilities</h3><p>Missing details become checks to make, not lost leads.</p></div></section>
+  </main>
+  <footer>REXS <span>Thoughtful searches begin with listening.</span></footer>
+</body>
+</html>

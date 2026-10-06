@@ -1,0 +1,532 @@
+{
+  "$defs": {
+    "Budget": {
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "default": "USD",
+          "title": "Currency",
+          "type": "string"
+        },
+        "target": {
+          "$ref": "#/$defs/Value"
+        },
+        "maximum": {
+          "$ref": "#/$defs/Value"
+        },
+        "flexibility": {
+          "default": "unspecified",
+          "enum": [
+            "fixed",
+            "flexible",
+            "unspecified"
+          ],
+          "title": "Flexibility",
+          "type": "string"
+        },
+        "flexibility_needs_review": {
+          "default": true,
+          "title": "Flexibility Needs Review",
+          "type": "boolean"
+        },
+        "basis": {
+          "default": "unspecified",
+          "enum": [
+            "base",
+            "total_monthly",
+            "unspecified"
+          ],
+          "title": "Basis",
+          "type": "string"
+        },
+        "basis_needs_review": {
+          "default": true,
+          "title": "Basis Needs Review",
+          "type": "boolean"
+        }
+      },
+      "title": "Budget",
+      "type": "object"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "minimum": 0,
+          "title": "End",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "text",
+        "start",
+        "end"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Feature": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "priority": {
+          "enum": [
+            "required",
+            "preferred",
+            "optional",
+            "avoid",
+            "context",
+            "unclear"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "importance": {
+          "maximum": 3,
+          "minimum": 0,
+          "title": "Importance",
+          "type": "number"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Evidence"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "needs_review": {
+          "title": "Needs Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "description",
+        "priority",
+        "confidence",
+        "importance",
+        "needs_review"
+      ],
+      "title": "Feature",
+      "type": "object"
+    },
+    "Location": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "desired",
+            "avoid",
+            "context",
+            "unclear"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "needs_review": {
+          "title": "Needs Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name",
+        "role",
+        "evidence",
+        "confidence",
+        "needs_review"
+      ],
+      "title": "Location",
+      "type": "object"
+    },
+    "MoveIn": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date"
+        },
+        "relation": {
+          "default": "unspecified",
+          "enum": [
+            "by",
+            "on",
+            "from",
+            "flexible",
+            "unspecified"
+          ],
+          "title": "Relation",
+          "type": "string"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Evidence"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "confidence": {
+          "default": 0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "needs_review": {
+          "default": true,
+          "title": "Needs Review",
+          "type": "boolean"
+        },
+        "year_inferred": {
+          "default": false,
+          "title": "Year Inferred",
+          "type": "boolean"
+        }
+      },
+      "title": "MoveIn",
+      "type": "object"
+    },
+    "Requirement": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "topic": {
+          "title": "Topic",
+          "type": "string"
+        },
+        "priority": {
+          "enum": [
+            "required",
+            "preferred",
+            "optional",
+            "avoid",
+            "context",
+            "unclear"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "importance": {
+          "maximum": 3,
+          "minimum": 0,
+          "title": "Importance",
+          "type": "number"
+        },
+        "weight": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Weight",
+          "type": "number"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "needs_review": {
+          "title": "Needs Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "description",
+        "topic",
+        "priority",
+        "importance",
+        "weight",
+        "confidence",
+        "evidence",
+        "needs_review"
+      ],
+      "title": "Requirement",
+      "type": "object"
+    },
+    "UnitOption": {
+      "additionalProperties": false,
+      "properties": {
+        "bedrooms": {
+          "maximum": 20,
+          "minimum": 0,
+          "title": "Bedrooms",
+          "type": "integer"
+        },
+        "bathrooms": {
+          "anyOf": [
+            {
+              "maximum": 20,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bathrooms"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "needs_review": {
+          "title": "Needs Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "bedrooms",
+        "evidence",
+        "confidence",
+        "needs_review"
+      ],
+      "title": "UnitOption",
+      "type": "object"
+    },
+    "Value": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Evidence"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "confidence": {
+          "default": 0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "needs_review": {
+          "default": true,
+          "title": "Needs Review",
+          "type": "boolean"
+        }
+      },
+      "title": "Value",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0",
+      "default": "0.1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "kind": {
+      "const": "search_criteria",
+      "default": "search_criteria",
+      "title": "Kind",
+      "type": "string"
+    },
+    "generated_at": {
+      "title": "Generated At",
+      "type": "string"
+    },
+    "reference_date": {
+      "format": "date",
+      "title": "Reference Date",
+      "type": "string"
+    },
+    "timezone": {
+      "default": "America/Chicago",
+      "title": "Timezone",
+      "type": "string"
+    },
+    "original_blurb": {
+      "title": "Original Blurb",
+      "type": "string"
+    },
+    "provider": {
+      "title": "Provider",
+      "type": "string"
+    },
+    "model": {
+      "title": "Model",
+      "type": "string"
+    },
+    "budget": {
+      "$ref": "#/$defs/Budget"
+    },
+    "move_in": {
+      "$ref": "#/$defs/MoveIn"
+    },
+    "unit_options": {
+      "items": {
+        "$ref": "#/$defs/UnitOption"
+      },
+      "title": "Unit Options",
+      "type": "array"
+    },
+    "locations": {
+      "items": {
+        "$ref": "#/$defs/Location"
+      },
+      "title": "Locations",
+      "type": "array"
+    },
+    "requirements": {
+      "items": {
+        "$ref": "#/$defs/Requirement"
+      },
+      "title": "Requirements",
+      "type": "array"
+    },
+    "features": {
+      "items": {
+        "$ref": "#/$defs/Feature"
+      },
+      "title": "Features",
+      "type": "array"
+    },
+    "laundry": {
+      "enum": [
+        "in_unit_required",
+        "shared_acceptable",
+        "no_preference",
+        "unspecified"
+      ],
+      "title": "Laundry",
+      "type": "string"
+    },
+    "laundry_needs_review": {
+      "title": "Laundry Needs Review",
+      "type": "boolean"
+    },
+    "scoring_policy": {
+      "additionalProperties": true,
+      "title": "Scoring Policy",
+      "type": "object"
+    },
+    "review_notes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Review Notes",
+      "type": "array"
+    },
+    "usage": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Usage",
+      "type": "object"
+    },
+    "judgments": {
+      "additionalProperties": true,
+      "title": "Judgments",
+      "type": "object"
+    }
+  },
+  "required": [
+    "generated_at",
+    "reference_date",
+    "original_blurb",
+    "provider",
+    "model",
+    "budget",
+    "move_in",
+    "unit_options",
+    "locations",
+    "requirements",
+    "features",
+    "laundry",
+    "laundry_needs_review",
+    "scoring_policy",
+    "review_notes",
+    "usage",
+    "judgments"
+  ],
+  "title": "SearchCriteria",
+  "type": "object"
+}
