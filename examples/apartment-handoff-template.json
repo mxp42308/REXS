@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "replace-with-run-id",
+  "generated_at": "2026-10-05T00:00:00-05:00",
+  "timezone": "America/Chicago",
+  "mode": "INTERNAL_REVIEW",
+  "client": {
+    "reference": "replace-with-client-reference",
+    "move_in_date": "2026-11-25",
+    "budget": {
+      "amount": 2100,
+      "currency": "USD",
+      "basis": "total_monthly"
+    },
+    "preferred_neighborhoods": [
+      "Gold Coast",
+      "River North"
+    ],
+    "allow_location_tradeoffs": true,
+    "criteria": [
+      {
+        "id": "laundry",
+        "description": "In-unit washer/dryer",
+        "priority": "hard"
+      }
+    ],
+    "assumptions": [
+      "EXAMPLE INPUT ONLY: replace all client values for each run."
+    ]
+  },
+  "coverage": {
+    "supplied_property_count": 0,
+    "supplied_unique_url_count": 0,
+    "pages_attempted": 0,
+    "readable_pages": 0,
+    "inventories_inspected": 0,
+    "limitations": [
+      "Empty starter handoff; no search has been performed."
+    ]
+  },
+  "properties": [],
+  "sources": [],
+  "website_audit": [],
+  "units": [],
+  "selected_unit_ids": [],
+  "researcher_notes": [
+    "Populate every unit field using the schema; use null for unknown numbers and dates. This example contains no real units."
+  ]
+}

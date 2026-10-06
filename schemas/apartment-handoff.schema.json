@@ -1,0 +1,800 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/apartment-handoff.schema.json",
+  "title": "Apartment researcher to Craft handoff v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "CLIENT_READY",
+        "INTERNAL_REVIEW"
+      ]
+    },
+    "client": {
+      "type": "object",
+      "properties": {
+        "reference": {
+          "type": "string"
+        },
+        "move_in_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "budget": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "currency": {
+              "const": "USD"
+            },
+            "basis": {
+              "enum": [
+                "base",
+                "total_monthly"
+              ]
+            }
+          },
+          "required": [
+            "amount",
+            "currency",
+            "basis"
+          ],
+          "additionalProperties": false
+        },
+        "preferred_neighborhoods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allow_location_tradeoffs": {
+          "type": "boolean"
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "priority": {
+                "enum": [
+                  "hard",
+                  "primary",
+                  "soft"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "description",
+              "priority"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "reference",
+        "move_in_date",
+        "budget",
+        "preferred_neighborhoods",
+        "allow_location_tradeoffs",
+        "criteria",
+        "assumptions"
+      ],
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "supplied_property_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "supplied_unique_url_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pages_attempted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "readable_pages": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "inventories_inspected": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "supplied_property_count",
+        "supplied_unique_url_count",
+        "pages_attempted",
+        "readable_pages",
+        "inventories_inspected",
+        "limitations"
+      ],
+      "additionalProperties": false
+    },
+    "properties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "website": {
+            "type": "string",
+            "pattern": "^https?://[^/ ]+"
+          },
+          "address": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "neighborhood": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location_assessment": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "website",
+          "address",
+          "neighborhood",
+          "location_assessment"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://[^/ ]+"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "kind": {
+            "enum": [
+              "unit_page",
+              "inventory",
+              "floorplan",
+              "amenities",
+              "faq",
+              "leasing_quote",
+              "agent_notes",
+              "secondary"
+            ]
+          },
+          "method": {
+            "enum": [
+              "http_html",
+              "embedded_json",
+              "visible_table",
+              "web_open",
+              "read_only_quote",
+              "agent_supplied"
+            ]
+          },
+          "cache_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "retrieved_at",
+          "kind",
+          "method",
+          "cache_note"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "website_audit": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "property_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "requested_url": {
+            "type": "string",
+            "pattern": "^https?://[^/ ]+"
+          },
+          "resolved_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https?://[^/ ]+"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "http_status": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "stage": {
+            "enum": [
+              "identity",
+              "landing",
+              "inventory",
+              "unit",
+              "amenities",
+              "quote"
+            ]
+          },
+          "status": {
+            "enum": [
+              "readable",
+              "blocked",
+              "failed",
+              "wrong_property",
+              "unverified"
+            ]
+          },
+          "extracted_unit_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "property_id",
+          "requested_url",
+          "resolved_url",
+          "retrieved_at",
+          "http_status",
+          "stage",
+          "status",
+          "extracted_unit_count",
+          "notes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "property_id": {
+            "type": "string"
+          },
+          "unit_number": {
+            "type": "string"
+          },
+          "unit_url": {
+            "type": "string",
+            "pattern": "^https?://[^/ ]+"
+          },
+          "link_kind": {
+            "enum": [
+              "exact_unit",
+              "inventory_record",
+              "read_only_quote"
+            ]
+          },
+          "unit_locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "floorplan": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "bedrooms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "bathrooms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "sqft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "pricing": {
+            "type": "object",
+            "properties": {
+              "currency": {
+                "const": "USD"
+              },
+              "advertised_min": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "advertised_max": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "advertised_basis": {
+                "enum": [
+                  "base",
+                  "effective",
+                  "total_monthly",
+                  "unknown"
+                ]
+              },
+              "gross_base_rent": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "mandatory_monthly_fees": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "utilities_monthly_allowance": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "comparable_monthly_cost": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "comparable_basis": {
+                "enum": [
+                  "base",
+                  "total_monthly",
+                  "unknown"
+                ]
+              },
+              "fees_complete": {
+                "type": "boolean"
+              },
+              "requested_date_quote_verified": {
+                "type": "boolean"
+              },
+              "lease_term_months": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "quote_move_in_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "concessions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "currency",
+              "advertised_min",
+              "advertised_max",
+              "advertised_basis",
+              "gross_base_rent",
+              "mandatory_monthly_fees",
+              "utilities_monthly_allowance",
+              "comparable_monthly_cost",
+              "comparable_basis",
+              "fees_complete",
+              "requested_date_quote_verified",
+              "lease_term_months",
+              "quote_move_in_date",
+              "concessions",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "availability": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "available",
+                  "unavailable",
+                  "unknown"
+                ]
+              },
+              "earliest_move_in": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "lease_start_min": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "lease_start_max": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "requested_date_verified": {
+                "type": "boolean"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "earliest_move_in",
+              "lease_start_min",
+              "lease_start_max",
+              "requested_date_verified",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "criteria": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "criterion_id": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "matched",
+                    "unmet",
+                    "unverified"
+                  ]
+                },
+                "basis": {
+                  "type": "string"
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "criterion_id",
+                "status",
+                "basis",
+                "source_ids"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "unit_features": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "description": {
+                  "type": "string"
+                },
+                "scope": {
+                  "enum": [
+                    "exact_unit",
+                    "all_units",
+                    "building",
+                    "select_units",
+                    "unverified"
+                  ]
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "description",
+                "scope",
+                "source_ids"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "property_amenities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "description": {
+                  "type": "string"
+                },
+                "scope": {
+                  "enum": [
+                    "exact_unit",
+                    "all_units",
+                    "building",
+                    "select_units",
+                    "unverified"
+                  ]
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "description",
+                "scope",
+                "source_ids"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://[^/ ]+"
+                },
+                "kind": {
+                  "enum": [
+                    "exact_unit",
+                    "floorplan",
+                    "property_reference"
+                  ]
+                },
+                "caption": {
+                  "type": "string"
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "url",
+                "kind",
+                "caption",
+                "source_ids"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "decision": {
+            "enum": [
+              "confirmed_match",
+              "agent_review",
+              "excluded",
+              "unverified"
+            ]
+          },
+          "publish_candidate": {
+            "type": "boolean"
+          },
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "unknowns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "conflicts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "description": {
+                  "type": "string"
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "resolution": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "material": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "description",
+                "source_ids",
+                "resolution",
+                "material"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "property_id",
+          "unit_number",
+          "unit_url",
+          "link_kind",
+          "unit_locator",
+          "floorplan",
+          "bedrooms",
+          "bathrooms",
+          "sqft",
+          "source_ids",
+          "pricing",
+          "availability",
+          "criteria",
+          "unit_features",
+          "property_amenities",
+          "images",
+          "decision",
+          "publish_candidate",
+          "rank",
+          "reasons",
+          "unknowns",
+          "conflicts"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "selected_unit_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "researcher_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "generated_at",
+    "timezone",
+    "mode",
+    "client",
+    "coverage",
+    "properties",
+    "sources",
+    "website_audit",
+    "units",
+    "selected_unit_ids",
+    "researcher_notes"
+  ],
+  "additionalProperties": false
+}
