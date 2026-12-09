@@ -1,0 +1,20 @@
+[Unit]
+Description=REXS ASCII web application
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=rexs
+WorkingDirectory=/opt/rexs
+EnvironmentFile=/etc/rexs.env
+ExecStartPre=/opt/rexs/.venv/bin/python -c "import os; assert os.environ.get('REXS_HOST') and len(os.environ.get('REXS_PASSWORD', '')) >= 16"
+Environment=PLAYWRIGHT_BROWSERS_PATH=/opt/rexs/browsers
+ExecStart=/opt/rexs/.venv/bin/uvicorn rexs.app:app --host 127.0.0.1 --port 8100 --workers 1 --forwarded-allow-ips 127.0.0.1
+Restart=on-failure
+RestartSec=3
+UMask=0077
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

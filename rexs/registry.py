@@ -17,6 +17,10 @@ from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 REGISTRY_PATH = Path(__file__).resolve().parents[1]/'data/property-registry.json'
+# Reviewed leasing URLs keyed by property ID and the original workbook URL.
+WEBSITE_CORRECTIONS = {
+    ('prop_d20a38afb866d80959ed', 'https://www.63elake.com/'): 'https://63elake.com/',
+}
 MAIN='http://schemas.openxmlformats.org/spreadsheetml/2006/main'
 REL='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
 NS={'m':MAIN}
@@ -159,6 +163,10 @@ def import_workbook(source):
                 base='prop_'+hashlib.sha256(identity.encode()).hexdigest()[:20]
                 ordinal=duplicates.get(base,0)+1;duplicates[base]=ordinal
                 pid=base if ordinal==1 else f'{base}_{ordinal}'
+                corrected_website = WEBSITE_CORRECTIONS.get((pid, canonical_url(website)))
+                if corrected_website:
+                    website = corrected_website
+                    website_candidates = [website]
                 properties.append({
                     'id':pid,'name':name,'location_label':label,'city_from_address':city,'state_from_address':state,'address':address,
                     'website_url':website,'website_canonical':canonical_url(website),'website_candidates':website_candidates,
@@ -212,8 +220,11 @@ def load_registry(path=REGISTRY_PATH):
 def property_queue(registry,focus=(),offset=0,limit=12):
     wanted={normalized(s) for s in focus if normalized(s)}
     def location_keys(p):
-        # Slash-separated labels supplied by the spreadsheet are retained as aliases.
-        return {normalized(x) for x in [p['location_label'],p['city_from_address'],*(p['location_label'] or '').split('/')] if x}
+        # Match on neighborhood / municipality labels only — never city_from_address.
+        # Using city would treat focus "Chicago" (or collisions) as every building in town.
+        label=p.get('location_label') or ''
+        parts=[label,*label.split('/')] if label else []
+        return {normalized(x) for x in parts if x and x.strip()}
     def priority(p):
         if not wanted: return 'research_queue'
         if location_keys(p)&wanted: return 'focus_location'
@@ -227,6 +238,7 @@ def property_queue(registry,focus=(),offset=0,limit=12):
     for p in rows[offset:offset+limit]:
         items.append({k:p[k] for k in ['id','name','location_label','city_from_address','state_from_address','address','website_url','website_candidates','maps_url','status','inventory_status','flags']}|{
             'priority':priority(p),'source_sheet':p['source']['sheet'],'source_row':p['source']['row'],
+            'lat':p.get('lat'),'lng':p.get('lng'),
             'next_action':'verify_site_identity_and_inspect_inventory' if p['website_url'] else ('reconcile_website_candidates' if p['website_candidates'] else 'verify_identity_and_find_website'),
         })
     return {'total_retained':len(rows),'focus_count':counts['focus_location'],'unknown_location_count':counts['location_needs_review'],

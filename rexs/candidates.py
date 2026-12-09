@@ -1,8 +1,11 @@
 """Bounded candidate discovery. Never replace the source text with a guessed value."""
+import json
 import re
 from dataclasses import dataclass
 from datetime import date
 from decimal import Decimal
+from functools import lru_cache
+from pathlib import Path
 
 from .models import Evidence
 
@@ -55,10 +58,12 @@ def money(text):
 MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december']
 MONTH_PATTERN = '|'.join(x[:3] + '(?:' + x[3:] + ')?' if len(x) > 3 else x for x in MONTHS)
 DATE = re.compile(r'\b(?:\d{4}-\d{2}-\d{2}|(?:'+MONTH_PATTERN+r')\.?\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+\d{4})?|\d{1,2}/\d{1,2}(?:/\d{2,4})?)\b', re.I)
+MONTHISH = re.compile(r'\b(?:(early|mid(?:dle)?|late)\s+)?('+MONTH_PATTERN+r')\.?(?:\s+(\d{4}))?\b', re.I)
 
 
 def dates(text, today):
     result = []
+    covered = []
     for m in DATE.finditer(text):
         s = m.group()
         inferred = False
@@ -77,8 +82,28 @@ def dates(text, today):
                 inferred = parts[3] is None
                 d = date(int(parts[3]) if parts[3] else today.year, month, int(parts[2]))
             result.append(Candidate(f'd{len(result)}', evidence(text, *m.span()), {'date': d.isoformat(), 'year_inferred': inferred}))
+            covered.append(m.span())
         except (ValueError, StopIteration):
             result.append(Candidate(f'd{len(result)}', evidence(text, *m.span()), {'date': None, 'year_inferred': inferred}))
+            covered.append(m.span())
+    for m in MONTHISH.finditer(text):
+        a, b = m.span()
+        if any(a < cb and ca < b for ca, cb in covered):
+            continue
+        qualifier = (m[1] or '').lower()
+        month_name = m[2]
+        year_raw = m[3]
+        try:
+            month = next(i+1 for i,x in enumerate(MONTHS) if x.startswith(month_name.lower()))
+            inferred = year_raw is None
+            year = int(year_raw) if year_raw else today.year
+            day = 1 if qualifier.startswith('early') or not qualifier else 15 if qualifier.startswith('mid') else 28
+            d = date(year, month, day)
+            result.append(Candidate(f'd{len(result)}', evidence(text, a, b), {'date': d.isoformat(), 'year_inferred': inferred}))
+            covered.append((a, b))
+        except (ValueError, StopIteration):
+            result.append(Candidate(f'd{len(result)}', evidence(text, a, b), {'date': None, 'year_inferred': True}))
+            covered.append((a, b))
     return result
 
 
@@ -95,19 +120,79 @@ def unit_types(text):
     return result
 
 
+LOCATION_LIST = re.compile(
+    r'\b(?:looking\s+(?:at|in|around)|close\s+to|near|around|within|in)\s+'
+    r'(.+?)(?=(?:\s+(?:looking\s+(?:at|in|around)|close\s+to|near|around|within)\b)|[.;\n]|$)',
+    re.I,
+)
+LOCATION_NOISE = re.compile(
+    r'\d|\b(?:with|by|budget|bedroom|building|laundry|washer|dryer|unit|place|reviews?|landlords?|walk|min|mins|minutes?|state|lux|luxury|package|amenities?)\b',
+    re.I,
+)
+
+
+@lru_cache(maxsize=1)
+def registry_location_labels():
+    path = Path(__file__).resolve().parents[1] / 'data' / 'property-registry.json'
+    try:
+        data = json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, ValueError, TypeError):
+        return ()
+    labels = set()
+    for prop in data.get('properties', []):
+        label = prop.get('location_label')
+        if not isinstance(label, str) or not label.strip():
+            continue
+        for part in re.split(r'\s*/\s*', label):
+            part = part.strip()
+            if part:
+                labels.add(part)
+                if part.casefold().startswith('the '):
+                    labels.add(part[4:].strip())
+    return tuple(sorted(labels, key=lambda x: (-len(x), x.casefold())))
+
+
+def _looks_like_registry_place(span_text):
+    from .locations_align import resolve_registry_label
+    return resolve_registry_label(span_text) is not None
+
+
 def locations(text):
-    # Broad discovery: Jev decides whether each span is a desired location or context.
-    spans = [m.span() for m in re.finditer(r'\b[A-Z][a-z]+(?:[ -]+[A-Z][a-z]+){0,4}\b', text)]
-    # Also keep lowercase location lists introduced by a location preposition.
-    for m in re.finditer(r'\b(?:in|near|around)\s+([^.;\n]+)', text, re.I):
+    # Prefer property-network labels and list phrasing; Jev still judges role.
+    spans = []
+    # Known registry labels (canonical + "The X" stripped variants are handled in the label list).
+    for label in registry_location_labels():
+        for m in re.finditer(r'\b' + re.escape(label) + r'\b', text, re.I):
+            spans.append(m.span())
+    # Lowercase / mixed lists introduced by location phrasing ("looking at", "close to", "in").
+    for m in LOCATION_LIST.finditer(text):
         for part in re.finditer(r'[^,]+', m[1]):
-            s = part.group().strip()
-            if not s: continue
-            for item in re.finditer(r'[^,]+?(?=\s+or\s+|\s+and\s+|$)', s):
-                v = re.sub(r'^(?:and|or)\s+', '', item.group().strip(), flags=re.I)
-                if 1 <= len(v.split()) <= 5 and not re.search(r'\d|\b(?:with|by|budget|bedroom|building)\b', v, re.I):
-                    a = m.start(1) + part.start() + part.group().index(s) + item.start() + item.group().index(v)
-                    spans.append((a,a+len(v)))
+            raw_part = part.group()
+            s = raw_part.strip()
+            if not s:
+                continue
+            part_rel = raw_part.casefold().find(s.casefold())
+            if part_rel < 0:
+                continue
+            for item in re.finditer(r'.+?(?=\s+or\s+|\s+and\s+|$)', s, re.I):
+                local = item.group().strip()
+                if not local:
+                    continue
+                v = re.sub(r'^(?:and|or|the)\s+', '', local, flags=re.I)
+                v = re.sub(r'\s+', ' ', v).strip(' .,')
+                if not (1 <= len(v.split()) <= 5) or LOCATION_NOISE.search(v):
+                    continue
+                if re.match(r'^(?:works|wants|looking|moving|close|prefer|needs?)\b', v, re.I):
+                    continue
+                local_rel = item.group().casefold().find(v.casefold())
+                if local_rel < 0:
+                    continue
+                a = m.start(1) + part.start() + part_rel + item.start() + local_rel
+                spans.append((a, a + len(v)))
+    # Title-case spans only when they resolve to the property network (drops "Looking", "Wants").
+    for m in re.finditer(r'\b[A-Z][a-z]+(?:[ -]+[A-Z][a-z]+){0,4}\b', text):
+        if _looks_like_registry_place(m.group()):
+            spans.append(m.span())
     unique=[]; seen=set()
     for a,b in sorted(set(spans)):
         v = text[a:b]

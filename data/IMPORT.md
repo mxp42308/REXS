@@ -17,8 +17,12 @@ The preserved original is byte-for-byte identical to the uploaded file.
 
 All records represent **properties/buildings**, not apartment units. Original
 values and hyperlinks are retained in [property-registry.json](property-registry.json)
-with source row references and the original file's SHA-256 checksum. No online
-identity, availability, unit feature, or pricing verification has been performed.
+with source row references and the original file's SHA-256 checksum. Imports do not verify
+availability, unit features, or pricing. One reviewed leasing URL correction
+is applied at import for 63 E Lake. Its workbook URL uses the `www` host,
+which failed Chromium certificate verification. The reviewed official
+[63 E Lake leasing site](https://63elake.com/) uses the bare domain and lists
+the same property address.
 
 The supplied example's location labels prioritize 108 records: 25 Streeterville,
 42 Lakeview, and 41 Lincoln Park. Eleven of those need a website found or conflicting

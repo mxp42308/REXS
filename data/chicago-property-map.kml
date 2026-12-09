@@ -1,0 +1,4444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Chicago Property Map</name>
+    <description><![CDATA[MAP AND VAULT WILL BE UPDATED EVERY WEDNESDAY AND SUNDAY!!!!!!!!!!!!!!<br><br>*WHEN IT COMES TO COMMISSION - ALWAYS CONFIRM, NEVER ASSUME* <br><br>1. Be sure to check boutique properties as supplemental resources when building your lists. <br><br>2. Drop in Blink with any missing or NEW information.]]></description>
+    <Style id="icon-1899-000000-normal">
+      <IconStyle>
+        <color>ff000000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-000000-highlight">
+      <IconStyle>
+        <color>ff000000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-000000">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-000000-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-000000-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-000000-nodesc-normal">
+      <IconStyle>
+        <color>ff000000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-000000-nodesc-highlight">
+      <IconStyle>
+        <color>ff000000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-000000-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-000000-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-000000-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-0F9D58-normal">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-0F9D58-highlight">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-0F9D58">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0F9D58-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0F9D58-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-0F9D58-nodesc-normal">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-0F9D58-nodesc-highlight">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-0F9D58-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0F9D58-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0F9D58-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-757575-normal">
+      <IconStyle>
+        <color>ff757575</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-757575-highlight">
+      <IconStyle>
+        <color>ff757575</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-757575">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-757575-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-757575-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-757575-nodesc-normal">
+      <IconStyle>
+        <color>ff757575</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-757575-nodesc-highlight">
+      <IconStyle>
+        <color>ff757575</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-757575-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-757575-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-757575-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-795548-nodesc-normal">
+      <IconStyle>
+        <color>ff485579</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-795548-nodesc-highlight">
+      <IconStyle>
+        <color>ff485579</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-795548-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-795548-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-795548-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-9C27B0-nodesc-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-9C27B0-nodesc-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-9C27B0-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-9C27B0-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-9C27B0-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-FFEA00-nodesc-normal">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-FFEA00-nodesc-highlight">
+      <IconStyle>
+        <color>ff00eaff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-FFEA00-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-FFEA00-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-FFEA00-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Working with Brokers</name>
+      <Placemark>
+        <name>The Ludlow Apartments*</name>
+        <description><![CDATA[Double check if working with brokers--they are listed on the mls <br>50%-$150 on all units]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6604756,41.9186473,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Quin Schaumburg Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0542448,42.0735487,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Western</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6869361,41.9162618,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1241 N Milwaukee Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6677391,41.9046161,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[The Residences at Addison & Clark]]></name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6555318,41.9472217,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>K2</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.64653,41.8888953,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arthurs of Old Town</name>
+        <description>Live Sheet Here: https://docs.google.com/spreadsheets/d/1SWtLw1XuTnt6um4rhdnpfQTR2UpCcpRiFE9RAW0Bdq8/edit#gid=355624254</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6362689,41.9039261,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monroe Aberdeen Place</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.654025,41.8808356,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LINEA </name>
+        <description>https://lineachicago.com/</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6346665,41.8855103,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Brixen</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.791399,41.9320768,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Niche 905</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6369675,41.8991139,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Optima Lakeview</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6459462,41.9447193,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Apartments at Lincoln Common</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6474751,41.9251215,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Old Town Park</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6353565,41.9022538,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Residences at NEWCITY</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6478474,41.908052,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Optima Signature</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6214391,41.8912707,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aston Chicago Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.622263,41.8911616,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>North Water Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6188114,41.8897136,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arrive Streeterville</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6187098,41.8932746,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Hudson</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6405383,41.896335,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI 808</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6343798,41.8970541,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI River North</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6316259,41.8901671,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>369 Grand</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.637334,41.8913209,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lake & Wells Apartments]]></name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6342223,41.8860812,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cascade Lakeshore East Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6153665,41.8869176,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Shoreham & Tides]]></name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6168219,41.8867601,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>North Harbor Tower</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6153159,41.885641,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>EMME Chicago Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6439393,41.8850484,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arkadia West Loop</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6464873,41.8789151,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Van Buren</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.647523,41.8768963,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porte Apartments Chicago</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6492462,41.8815422,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Parker</name>
+        <description><![CDATA[Studios - $1,000<br>One Bedrooms - $1,250<br>Two Bedrooms - $1,750<br>Three Bedrooms - $2,500]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6481843,41.8854646,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Evo Union Park Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6640729,41.8849841,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1611 West Division</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6679805,41.9031916,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI Lofts</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6312233,41.8712889,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI 900</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6310104,41.8704455,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Eleven40</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.627223,41.8677223,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wrigleyville Lofts</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6539112,41.9534842,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Gallery on Wells</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6339336,41.8935502,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Shelby</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6242326,41.8507617,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Luxe on Chicago Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6737163,41.8962042,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>JeffJack Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6427977,41.8778857,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Mason</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6610562,41.88499,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Landmark West Loop</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6536623,41.876345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Atrio</name>
+        <description><![CDATA[Booking Tours: We recommend brokers book tours on behalf of clients via our website. Simply enter your client's name, contact information, and move details. Schedule A Tour of our Chicago Apartments in IMD | Atrio<br><br>Virtual Assistance: Please inform your clients that they may receive outreach from our virtual/AI assistant; however, they can disregard it. Attached, you'll find our updated price sheet for your reference.<br><br>Flexible Options: For clients eager to tour Atrio before the available dates, brokers are welcome to conduct virtual tours from their offices. While not a formal appointment with our leasing office, it provides a glimpse of our offerings. Note that prices may vary, so completing the application secures the rate.]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6749587,41.8746777,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SCIO at the Medical District</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.665767,41.8705085,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>215 West Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.63463,41.8826347,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Eleven Thirty</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6245008,41.868698,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MILA Luxury Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6247454,41.8859511,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One Bennett Park Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6155923,41.8915302,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>500 Lake Shore Drive Luxury Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6150473,41.8916056,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Eight O Five</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6325028,41.8968245,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>73 East Lake</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6253909,41.885446,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mondial River West</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.650445,41.8953115,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Randolph Tower City Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6333689,41.8848766,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arrive LEX</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6224997,41.8531449,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>State and Grand by Greystar</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6276558,41.8910439,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Millie on Michigan</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6250007,41.8869919,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI Evanston</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6785383,42.0314793,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Circa 922</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6505718,41.8834366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Parkline Chicago Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6259044,41.8846251,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Morgan at Loyola Station</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6596863,41.9951095,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Elevate Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6524097,41.9275053,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>61 Banks Street</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6262922,41.9065132,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>415 Premier Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6748255,42.0196286,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Lydian</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6759338,41.874279,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>100 Forest Place</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8003017,41.8891988,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI at Seven Bridges</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0714146,41.7670307,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI Deerfield</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8662055,42.152107,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lathrop</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6790534,41.93256,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burnham Pointe</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6309198,41.8724966,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Marlowe Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6337364,41.8946846,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Grand Plaza</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6288347,41.8921413,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Onni Fulton Market</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6467596,41.8886472,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One Six Six</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6548019,41.8849969,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Willow Glen</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.881747,41.728672,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sentral Michigan Avenue</name>
+        <description>https://sentral.com/lease-apartment</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6247182,41.8715829,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>River West Lofts</name>
+        <description>Will note on website if the unit is available to brokers or not</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6510163,41.8948595,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2950 N Sheridan - Wirtz Residential</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6396566,41.9358575,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Row Fulton Market Pre-Leasing Center</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6518171,41.8868754,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lake Meadows</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6165933,41.8352439,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3240 N Lake Shore Drive - Wirtz Residential</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6400892,41.9415374,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arrive South Loop</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6251463,41.8557201,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>727 West Madison</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6469443,41.8815628,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Parc Huron</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6413504,41.8943395,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chestnut Tower Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6324094,41.8978313,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Spoke</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6530417,41.8958959,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Grand Central Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6344084,41.8740944,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Sinclair</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6324771,41.9040887,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Thompson at Fulton Market</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6672237,41.8849874,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Union West Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6518208,41.8829436,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Roosevelt Collection Lofts</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6320553,41.8682329,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NEMA Chicago</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6233731,41.8670156,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cityfront Place</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6181011,41.8891898,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1000M Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6245723,41.8700077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Inspire West Town</name>
+        <description>Recently taken over by Cagan, so confirm commission</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.656381,41.8937424,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>District 1860 Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.7408026,42.0122132,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Presidential Towers</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6419131,41.88119,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arrive Michigan Avenue</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.624529,41.8650171,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Solverre</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6492544,41.9659606,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3450 North Lake Shore Drive</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6416405,41.9451017,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The 808 Cleveland Managed by Common</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.640948,41.896781,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Seneca Apartments</name>
+        <description><![CDATA[100% for 9-15 month leases<br>75% for under 9 months]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6213761,41.8986235,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One East Delaware*</name>
+        <description>check golub emails</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6278805,41.8989377,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1401 S. State Apartments</name>
+        <description><![CDATA[Studios/1 beds: 125%<br>2 beds: 150%]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6271285,41.8638784,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hubbard Place</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6385043,41.8903888,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Kent</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6434249,41.9303703,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SoNo East Apartments*</name>
+        <description>$1500 for Studio/convertible, $2000 for one-bed, and $2500 for two-bed</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6500263,41.9089419,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Coppia</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6545086,41.8764499,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Vivian</name>
+        <description>100%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6607301,42.0058605,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gateway West Loop</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6482858,41.8815112,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1407 On Michigan**</name>
+        <description>**Waiting on broker agreement so get EVERYTHING in writing**</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6238287,41.8635396,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Trio Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6458963,41.8876872,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Westerly</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6551696,41.8952406,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Reed</name>
+        <description>Guarantors accepted </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6348061,41.8722771,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>63 E Lake</name>
+        <description><![CDATA[100% Net<br>JETTY ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6257005,41.885581,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Paper Box Lofts</name>
+        <description><![CDATA[paperboxloftschicago.com<br><br>*check MLS for listing details and contact]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6333678,41.8921656,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Millennium on LaSalle*</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6318664,41.8810958,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flora</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6554136,41.8879989,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Bernardin Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6266907,41.8963865,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Upshore Chapter</name>
+        <description>New management - pays 100%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6542677,41.9652525,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wolf Point West</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6383448,41.8877023,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Xavier Apartments*</name>
+        <description>75%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6441958,41.9035095,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1553 W Hollywood Ave</name>
+        <description><![CDATA[100% as of 10/07<br><br>TMG ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6694012,41.9849335,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wolf Point East</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6369054,41.8877587,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Platform 4611 Apartments</name>
+        <description>Can hold for 30 days </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.657359,41.965781,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MiCA Apartments (South Building)</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6956925,41.922096,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Asbury Plaza</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6303732,41.8963098,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aspire Residences</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6253088,41.8538215,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Viridian on Sheridan*</name>
+        <description><![CDATA[1 & 2 beds = 100%<br>3 beds = 125%]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6493447,41.9529083,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monroe Aberdeen Place</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.654025,41.8808356,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Catalyst</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6438837,41.8836383,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Belden-Stratford*</name>
+        <description><![CDATA[Double check if working with brokers*<br><br>*As of 3/22/24]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6370407,41.9242161,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Alta at K Station</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6418711,41.8889132,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Montrose Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6525562,41.9613122,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1647 N Milwaukee Apartments</name>
+        <description><![CDATA[https://1647milwaukee.com/floorplans/<br><br>Map link is incorrect use one listed above ^]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6788313,41.9114446,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Parq Fulton Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6626597,41.8845457,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>HUBBARD221</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6350694,41.8899083,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Triangle Square Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6714635,41.9212336,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MiCA Apartments (North Building)</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6965038,41.9226232,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Century Tower</name>
+        <description>Needs to be conditionally approved before adding a co signer or guarantor </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6337578,41.8860334,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Somerset Place Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6545301,41.9736605,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2101 South Michigan Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6235969,41.8540842,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1313 Randolph Street Lofts</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6594231,41.8838597,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Echelon Chicago</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6442347,41.8890152,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Marquee at Block 37</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6287544,41.8843574,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Coast at Lakeshore East</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6185575,41.8874384,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OneEleven</name>
+        <description>Accepts Guarantors </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6316405,41.8866967,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sage West Loop Apartments*</name>
+        <description>Leasing by Cross Street, so confirm via MLS or on-site agent, usually 50%-$150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6535914,41.8767593,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Elm Street Plaza</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6302335,41.902973,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Park Heights by the Lake Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5705294,41.7732124,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Foundry</name>
+        <description>https://www.livefoundrychicago.com/</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6515047,41.9076922,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lodge Evanston*</name>
+        <description>75% - $250 or $350 depending on the unit</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6867817,42.0485126,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Straits Row Apartments</name>
+        <description>75% as of 8/2025</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6315688,41.873745,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sienna*</name>
+        <description>Refer to MLS for all details (75% - $250). *Listed under 423 E Ohio St</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6166582,41.8925469,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Halsted Flats</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6498149,41.9505804,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Prairie Shores</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.616882,41.8409896,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wells Place Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6334296,41.8713205,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chestnut Place</name>
+        <description>check golub emails</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6286042,41.8981329,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Oliver on LaSalle Apartments*</name>
+        <description><![CDATA[As of Feb 2025:<br> 50% of 85% - $200<br><br>Tyson is the list broker for the MLS listings for some of the units here. However, all communication and touring is done through Autumn (also Apartment Source agent). Only some units are on the MLS but Autumn and Apartment Source represent whole building]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6337132,41.9032482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Pierce at 7 Van Buren</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.774961,41.8744836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Elle</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6327652,41.8718492,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Scott Residences</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6351127,41.9048402,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1400 Wabash*</name>
+        <description>50% on all units</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.626135,41.863987,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fulbrix Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6591521,41.8847427,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Cooper</name>
+        <description>Accepts Guarantors </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6339106,41.8725605,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1333 Wabash (One333)</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6254719,41.8647489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Elizabeth Chicago*</name>
+        <description>100% - $200 NE</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6587761,41.8865221,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Atwater Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6179087,41.8922427,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LAWRENCE LOFTS CHICAGO - Uptown, Andersonville</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6566231,41.9689197,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Oak Park City Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.7919801,41.8880808,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>EnV Chicago</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6336385,41.8887714,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>West77 Apartments</name>
+        <description>*Property lists 2 units at a time, call / email for additional availability</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6306762,41.8947334,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Woodland Park by the Lake</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6108548,41.8322211,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SKY55</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6237511,41.8660784,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Portrait Uptown</name>
+        <description>Only pay on units listed on MLS</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6542852,41.9637344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Coeval Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.625354,41.8639621,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Park Evanston</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.679489,42.0471613,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Imprint</name>
+        <description>As of October 2024 - always confirm</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6303793,41.8732583,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fisher Building City Club Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6289978,41.8771686,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Carol Stream Crossing</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -88.1019417,41.8918041,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Oak Park Place Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8043528,41.8899183,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>E2 Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6850483,42.051815,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Elmhurst Terrace</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9578581,41.8912408,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Eleven33</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8046879,41.8864091,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Streeter</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6191022,41.8921031,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>International Village Schaumburg</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -88.047434,42.070974,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The 450 Apartments</name>
+        <description>55%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0249073,41.849261,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>International Village Lombard</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0313895,41.8571838,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Stewart School Lofts</name>
+        <description>50% - $100</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6557998,41.9643936,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Clark Apartments</name>
+        <description>100%-$150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6309337,41.9041674,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1625 N Milwaukee Ave</name>
+        <description><![CDATA[*50% - $150<br>https://www.lipeproperty.com/1625-n-milwaukee-residential]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6782989,41.9114342,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1510 W Division St</name>
+        <description><![CDATA[*50% - $150<br>https://www.lipeproperty.com/1728-w-division-residential]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6656187,41.9035511,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1728 W Division St</name>
+        <description><![CDATA[*50% - $150<br>https://www.lipeproperty.com/1728-w-division-residential]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6711194,41.9035601,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gild*</name>
+        <description>Refer to MLS for all details (50% - $150). Do not call onsite team (Reside). Contact Adrien Bellagio via MLS (listed under 1210 N State Pkwy) </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6290804,41.9043496,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Glen View</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8220606,42.0561155,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Evanston Gateway</name>
+        <description>50% - $100</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6764353,42.0199314,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1666 W Pratt Blvd</name>
+        <description><![CDATA[50% <br>https://www.36management.com/]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6725296,42.0055727,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lakeview 3200</name>
+        <description>55%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6511673,41.940303,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3301 N Sheffield</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.65382,41.9419112,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1621 S Carpenter Apartments</name>
+        <description><![CDATA[*50% - $150<br>**CHECK WEBSITE + MLS FOR ACCURATE LISTING INFO<br>https://www.lipeproperty.com/1621scarpenter]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6531829,41.8592258,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Columbus Plaza</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6212873,41.8877621,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Trailhead Apartments*</name>
+        <description>Mostly working with us at 50% - $100, still confirm though</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6876984,41.9133846,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Panorama Apartments</name>
+        <description>$500</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6527484,41.9421315,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Harmony Apartments | 4511 N Clark St*</name>
+        <description>50% - $150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6663154,41.9639213,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Versailles on the Lakes Oakbrook</name>
+        <description>55%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9760657,41.8497602,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nevéseno</name>
+        <description><![CDATA[1 beds: 50%<br>2 beds: 125%]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6234857,41.8585959,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1553 North Wells Street</name>
+        <description><![CDATA[50% - $150<br><br>https://www.peakproperties.biz/apartments/il/chicago/1553-n-wells-st0/index.aspx]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6343871,41.9107682,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Audley</name>
+        <description>50% as of 7/2025</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6425617,41.9316956,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Porter</name>
+        <description><![CDATA[Studios & 1 Beds - 50%<br>1+ Dens and 2 Beds - 100%]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.802757,41.8851999,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Logan Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.7043755,41.9270854,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>871 N. Franklin</name>
+        <description><![CDATA[Studios - $750<br>One Beds - $1,500<br>Two Beds - $2,000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6355248,41.8987195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI at Seven Bridges</name>
+        <description><![CDATA[12-13 mo leases: 50%<br>6-11: 25%<br>3-5: 12.5%]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0716973,41.7660828,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Dylan</name>
+        <description>50% - $200 NE</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6523958,41.8849744,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Metro 59</name>
+        <description>$400 FF</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.2084947,41.7738164,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Leo</name>
+        <description><![CDATA[$1000 - studio/junior one beds<br>$1500 - 1 bed<br>$2000 - 2 beds]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.633811,41.8960303,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Opus Chicago</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6743559,41.951713,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Marq On Main</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0741389,41.798931,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Residences at 8 East Huron</name>
+        <description><![CDATA[Studios: $1,200 <br>1 Beds: $1,500<br>2 Beds: $2,000 <br>PH: $3,000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6279149,41.8950138,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Ainslie</name>
+        <description>50%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.668211,41.972168,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Reserve</name>
+        <description>$300 FF </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.687691,42.053489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>465 North Park</name>
+        <description><![CDATA[Studios/Convertibles/1 beds: 75%<br>2 bed/3 bed: 50% ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.619136,41.890696,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Treehouse of Schaumburg Luxury Apartments</name>
+        <description>55%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0530844,42.0727635,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Medallion</name>
+        <description>50%-$250</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.644191,41.9381554,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Central Park East</name>
+        <description>55%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.964415,42.0660641,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>North 680</name>
+        <description>37.5%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0600906,42.0745425,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>860 Dewitt</name>
+        <description>50%- $150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.620519,41.8987824,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nevele22</name>
+        <description>50% - $150 </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6560115,41.8964324,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Quincy Station</name>
+        <description>50% - $150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9755713,41.7949539,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One Arlington Apartments</name>
+        <description>50% as of 10/23</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0244947,42.0900571,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Premier Luxury Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8657124,41.9358581,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Residences of Orland Park Crossing*</name>
+        <description>55% on 11mo+ lease terms</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8516087,41.6358731,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Windscape of Naperville Apartments*</name>
+        <description>55%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.1608455,41.7844765,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lilac Station</name>
+        <description>50% - $150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0181688,41.8863299,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Archer</name>
+        <description><![CDATA[50%-150 Everything can be done on MLS <br><br>With Daniel Management Now ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6327011,41.9043156,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Mabel Exchange Apartments*</name>
+        <description>50% - $150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6695126,41.9891945,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>913 W School St</name>
+        <description><![CDATA[https://www.quadrelrealtygroup.com/property/913-w-school/<br><br>50% - $190]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.652593,41.94165,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hugo Apartments River North</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6397328,41.8958264,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ReNew Oak Park</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.7998712,41.8890884,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cassidy on Canal</name>
+        <description><![CDATA[Studios - $1500<br>Jr 1 Bed - $2000<br>1 Bed - $2500<br>1 Bed + Den - $3000<br>2 Bed - $4000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6402552,41.8886297,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Albion Evanston</name>
+        <description><![CDATA[Studios, Convertibles, 1 beds: $500<br>2 beds: $1000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6823659,42.0448734,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One Chicago</name>
+        <description><![CDATA[23 West Apartments and Lofts:<br>Studio - $500<br>Conv. and Jr. One Bed - $1,000<br>One Bed + One Bed Den - $1,500<br>Two Bed - $2,500<br>Three Bed - $3,500<br><br>One Chicago Apartments:<br>One Bed + One Bed Den - $2,000<br>Two Bed and Two Bed Den - $3,500<br>Three Bed - $5,000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6288399,41.8961644,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Two East Oak</name>
+        <description><![CDATA[40% - $150<br>Website is accurate pricing - sheet has videos and details: https://docs.google.com/spreadsheets/d/1W7R5UhAMbFnm_etGa0brecXBI_4LWnmLojhKPld2wa4/edit?usp=sharing]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6280857,41.9009321,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Monarch</name>
+        <description>$750</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8707795,42.0549713,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Granville Apartments</name>
+        <description><![CDATA[2 beds -  $500<br>3 beds - $650 <br>4 beds - $750 ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6573802,41.9956165,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NEXT Apartments</name>
+        <description><![CDATA[Studios - 75%<br>1 beds - 75%]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6375246,41.8979847,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barrington Lakes Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -88.1328753,42.0625041,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kingsbury Plaza</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6401544,41.8909068,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Avra West Loop</name>
+        <description>Leasing by Cross Street so confirm via MLS or on-site agent, usually 50%-$150</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6553815,41.8763814,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lake Shore Plaza</name>
+        <description><![CDATA[Studio/Convertible: $750<br>1 beds: $1000<br>2 beds: $1250]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.616281,41.892501,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Metro 19 Apartments</name>
+        <description><![CDATA[as of 8/2026<br>$500 <br>Schedule online]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0689498,41.9834331,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Two West</name>
+        <description><![CDATA[50% of net effective rent for units NOT listed on MLS<br>65% of net effective rent - $250 MLS Fee (if listed on MLS) up to $9,000<br>50% of net effective rent - $250 MLS Fee (if listed on MLS) over $9,001]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6287529,41.8993923,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>920 N Wells</name>
+        <description><![CDATA[$1000 for studios<br> $1750 for 1BR<br>$2000 for 2BR<br>$3500 for 3BR]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6346442,41.8996496,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Albion Oak Park</name>
+        <description>$400 flat fee </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8004482,41.8887992,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1350-1360 Lake Shore Drive</name>
+        <description><![CDATA[Studios: $750<br>1 Beds: $1,000<br>2 Beds: $1,500]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6263838,41.9072024,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Eight Eleven Uptown</name>
+        <description><![CDATA[Studio- $1000<br>One Bed- $1500<br>Two Bed- $2000<br>Three Bed-$2500]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6502906,41.9625802,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>868 N Wells Apartments</name>
+        <description><![CDATA[If a single broker gets 3 leases in a 45 day period, 920 will pay them 100% net commission on those 3 deals and 100% net commission for the rest of the calendar year. <br><br>If it's less than 3 deals, here is the flat fee structure:<br><br>Studios - $1,000<br>One Beds - $1,750<br>Two Beds - $2,500<br>Three Bed - $3,500<br>Three Bed Duplexes - $5,000 ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.634611,41.898569,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1250 LaSalle | Old Town Apartments*</name>
+        <description><![CDATA[Not working with brokers as of Feb 18th 2025<br>50% - $150<br>Double check if working with brokers*]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.63338,41.9051489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Village in the Park Apartments</name>
+        <description>$300</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0877928,42.0535072,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>One Superior Place Apartments*</name>
+        <description><![CDATA[Studio/ Convertible - $1250<br>1 bed - $1500<br>2 bed - $2000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6289296,41.8954527,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Element at Veridian</name>
+        <description>$750 flat fee</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -88.0549774,42.0682487,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1000 South Clark ($1000 FF)</name>
+        <description><![CDATA[Studio: $750 <br>1Bed: $1000<br>2Bed: $1250<br>3Bed: 50% NE]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.631142,41.8695089,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Roosevelt Square</name>
+        <description><![CDATA[little info- will update <br>rooseveltsquareleasing@related.com <br>100% on all 12 month leases ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6609196,41.8695359,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1225 Old Town Apartments</name>
+        <description><![CDATA[Studios + Convertibles - $1500<br> 1 beds - $2000 <br>2 beds - $2500<br>3 beds - $3000 ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6343403,41.9047108,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1001 South State</name>
+        <description><![CDATA[Studios - $1,200<br>1 beds - $1,500<br>2 beds - $2,200<br>3 beds - $3,200]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6272909,41.8701657,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cobbler Square Lofts</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6349455,41.9072162,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Deco North Lake Shore</name>
+        <description><![CDATA[100% on renovated units<br>50% on classic units]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6262677,41.9079504,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Four50 Residences**</name>
+        <description><![CDATA[can be on and off but they are working with us currently*<br><br>https://www.thesisigresidences.com/four50-residences#Availability<br><br>studios: $1000<br>1 bed: $1500<br>2 bed: $2000<br>as of 8/14/2025]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6414984,41.9404106,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ELEVEN5 Lake Apartments</name>
+        <description>55%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9552427,42.2891908,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hancock Square at Arlington Station</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9811172,42.08395,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>L Logan Square Apartments</name>
+        <description>50% - $150 (Feb 2026)</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6941566,41.9213004,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Twin Lake Towers</name>
+        <description>50% (Feb 2026)</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9816861,41.779195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arco Old Town</name>
+        <description>50% </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.636807,41.9109217,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Exhibit on Superior</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.633528,41.8953859,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Renew Waterside</name>
+        <description>100% </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6165167,41.8928645,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aberdeen Crossing</name>
+        <description>Pay 50%</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6550274,41.8913573,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Carriage House Lofts</name>
+        <description>Working with us on vacant units </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6267691,41.8605195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Albion Highland Park</name>
+        <description><![CDATA[1 bed- $500 <br>2 bed-$1000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8043726,42.1858613,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Oaks of Vernon Hills</name>
+        <description><![CDATA[50% on all standard units<br>100% On all town homes]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9470743,42.2106537,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Than Tower</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6381811,41.9073428,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NoCa Blu</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6975631,41.9240722,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kelmscott Park</name>
+        <description><![CDATA[1 & 2 beds -$1000<br>2 + Den & 3 Beds- $2000]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8423893,42.2593642,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Majestic Luxury Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9477402,42.2464976,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Galewood Residences</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.803501,41.909599,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Bellwether Residences | Chicago Loop</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6312191,41.8805691,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wave Lakeview Apartments</name>
+        <description>They work with us on the MLS. Check 420 W Belmont </description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6403946,41.9404231,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Left Bank</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6403092,41.887159,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Post Chicago Apartments</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6502213,41.9081818,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Stead 220 Fulton Market</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6611319,41.8861814,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>AMLI West Loop</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6493973,41.8789973,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>220 WIL</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6349562,41.89102,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>626 On The Park</name>
+        <styleUrl>#icon-1899-0F9D58-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6263012,41.8737737,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>DOES NOT PAY (SUBJECT TO CHANGE)</name>
+      <Placemark>
+        <name>21 E. Chestnut</name>
+        <description>check golub emails</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.62718,41.898133,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Atworth at Mellody Farm</name>
+        <description>Does not pay- check back in the fall 2026</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9437482,42.2440244,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aqua at Lakeshore East Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6197882,41.8864808,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aurelien Apartments</name>
+        <description><![CDATA[100% (Excluding PH's)]]></description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6308951,41.8974253,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arrive Oak Brook Heights</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9796739,41.8214045,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Luxe Logan Square</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6902787,41.9173536,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Welkin Apartments</name>
+        <description><![CDATA[troy@mybestlifechicago.com (312-877-4544)<br><br>50% on first lease<br>60% on second<br>70% on third]]></description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.8888399,42.0412436,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Luxe on Madison Apartments</name>
+        <description>STYL now- slowly starting to work with us, so confirm with them! (11/9/25)</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6578811,41.8819658,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A.M. 1980 Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6883016,41.9172275,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Raven Apartments*</name>
+        <description>Open to working with brokers - need to sign agreement </description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6750838,41.9680648,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>North+Vine</name>
+        <description>Not working with us as of 7/15/24</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6450811,41.9108804,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Saint Grand</name>
+        <description><![CDATA[Studios: NO CO-OP<br>Convertibles: $1000 <br>1 Bedrooms: $1500 <br>1 Bedroom + Dens: $2000 <br>2 Bedrooms: $2500 <br>2 Bedrooms + Dens: $3000]]></description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6224609,41.8920494,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>K Square Apartments</name>
+        <description>no longer working with brokers 1/7/27</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6345429,41.9143062,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Low-Line Commons*</name>
+        <description><![CDATA[not working with brokers as of 12/16/25<br><br>Owned by Highland Partners: chicago@highlandptrs.com <br><br>Website: https://www.highlandptrs.com/chicago-availability]]></description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.66836,41.944016,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Anderson Point*</name>
+        <description><![CDATA[worked with us in the past but hasn't recently since management change. could double check]]></description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6702108,41.9853963,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Astoria Tower Chicago*</name>
+        <description>No pay as of 6/18</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6271454,41.8706451,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Residences at Sawmill Station*</name>
+        <description>Not working as of mid May 2024</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.793851,42.0398518,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3Eleven Luxury Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6358219,41.8905418,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>21st Street Lofts</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6247321,41.85399,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ovaltine Court</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.9677218,41.886855,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>330 S Wells Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6339043,41.877106,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Jax</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6584448,41.8779903,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>640 North Wells Apartments*</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6344416,41.8937373,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Library Lofts</name>
+        <description><![CDATA[Sometimes pays on vacants units: https://yourcrossstreet.com/leasing/il/chicago/loop/60605/library-lofts-2/<br><br>Also check MLS]]></description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6314001,41.8739232,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Affinity on North Ave.</name>
+        <description>Could double check but rarely responds</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6429658,41.9107647,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Maple and Main Apartments</name>
+        <description>TBD</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -88.00996,41.7914794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flair Tower Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6352123,41.8942195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Madison at Racine</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6570283,41.8818196,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Eugenie Terrace on the Park</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6337119,41.9137962,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1435 North Wells</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.634303,41.9087662,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Southport Lofts</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6630105,41.9194966,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Moment Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6171688,41.8921765,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Germain House</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6510541,41.8960044,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cadence Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6777497,41.8719299,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Park View Apartments*</name>
+        <description>*Check availability - they go back and forth </description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6357424,41.9175532,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>14 West Elm Apartments*</name>
+        <description>*Check availability - they go back and forth </description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6292457,41.9034009,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>No. 508</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6419147,41.9331484,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Henry - Ravenswood</name>
+        <description>formerly flats, now owned by cross street</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6756308,41.9611572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Edge on Broadway</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6600059,41.9937216,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arthur on Aberdeen</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6548361,41.8859741,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Atrium at Old Town Park</name>
+        <description>Income restricted housing</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6364053,41.9035706,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>River North Park Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6364378,41.8909349,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Edison Apartments</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6553486,41.9765438,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>FLATS* (some work with brokers)</name>
+      <Placemark>
+        <name>The Alfred - Loop</name>
+        <description><![CDATA[75% Net as of 2/15/25<br>3.5 income ]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6265928,41.8802114,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Bush Temple - River North*</name>
+        <description><![CDATA[75% as of 6/13/25<br>Double check if working with brokers*]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6315824,41.8970579,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Ardus *</name>
+        <description><![CDATA[100% as of 9/2025<br>can be on and off*<br><br>Leasing@livetheardus.com]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6330424,41.8945959,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Duncan - West Loop</name>
+        <description><![CDATA[Currently working with us, but note that they're flats so things change often!]]></description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6659297,41.8810487,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Rosie</name>
+        <description>Flats, so always confirm!</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6573147,41.8618082,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Otis</name>
+        <description>Flats, so always confirm!</description>
+        <styleUrl>#icon-1899-0F9D58</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6633103,41.8613389,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Sally</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6593522,41.9751376,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Teller House</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6592246,41.9688507,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Bachelor*</name>
+        <description>DOES NOT PAY</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6591815,41.9655765,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Draper - Uptown</name>
+        <description>not currently working with brokers as of July 2024</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6602626,41.9740293,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Heron*</name>
+        <description>*not currently working with brokers as of June 2024</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.655342,41.981425,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The June - Uptown*</name>
+        <description>DOES NOT PAY</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6594507,41.9762176,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Lawrence House - Uptown</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6558099,41.9691927,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Milwood</name>
+        <description><![CDATA[Previously a flats property but not sure what's happening with it now. Keeping here in case we get clarity.]]></description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6736045,41.9077197,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Ridge — FLATS®*</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6607328,41.9838086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Synagogue - Uptown*</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.655947,41.9741499,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Wilmore*</name>
+        <description>*Not paying as of Feb 2024</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6564954,41.9656183,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Windale*</name>
+        <styleUrl>#icon-1899-000000-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.657839,41.9914596,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Winnie - FLATS*</name>
+        <description>*Not paying as of Feb 2024</description>
+        <styleUrl>#icon-1899-000000</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6580003,41.968566,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Group Fox (50% - ALWAYS CONFIRM)</name>
+      <Placemark>
+        <name>The Patricians Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6395119,41.9251641,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>65 E Scott Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.625953,41.9045708,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ashland Manor Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.670188,41.9711438,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Astor House</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6277235,41.906997,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Axis Apartments & Lofts]]></name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6164365,41.8941283,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Berteau Manor Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6695199,41.9581875,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>777 South State</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6271912,41.8719985,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Buena Shores</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6513108,41.9583067,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Van der Rohe Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6392302,41.9353195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Clarendon Shores Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6503289,41.9689428,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fullerton Lofts Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6662191,41.9249075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Grace Shores Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6466677,41.951771,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Green Manor Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6670113,41.9628132,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hamilton Place Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6841787,42.0058506,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lofts at River East</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6158019,41.8909878,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Melrose Shores Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6427397,41.9414553,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>North Flats</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6734298,41.9104325,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Park Shores</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6553,41.9600531,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Presidential Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6779149,42.0322703,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rockwell Manor Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6939983,41.9614147,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sheridan Shores Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6463568,41.9532847,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Chatelaine Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6212797,41.8982146,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Pelham</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6375214,41.9202671,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wilson Manor Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6864322,41.9651779,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Winthrop Place Apartments</name>
+        <styleUrl>#icon-1899-FFEA00-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6584897,41.9930873,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Horizon Realty Group (100% - ALWAYS CONFIRM) </name>
+      <Placemark>
+        <name>Oakdale Terrace</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6429049,41.9353355,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barry Court</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6478224,41.9382913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Park Michigan</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6245727,41.8669892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2228 N Kenmore</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6550699,41.9225667,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2555 N Clark</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6421578,41.929697,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Wrightwood</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.64203,41.9306236,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sheffield Lofts by Horizon Realty Group</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6543741,41.9385059,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Buena Terrace</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6550643,41.959805,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wilson Court</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6763454,41.9648959,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wolcott Court</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6756364,41.9689572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Harry Frank Building</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6779053,41.9689431,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Renaissance by Horizon Realty Group</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6524843,41.9731155,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The District @ Sheridan</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6556691,41.9830006,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Bryn</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.655453,41.9839704,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Edge @ Sheridan</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6557771,41.9894945,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sheridan Glen</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.655835,41.9921065,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sheridan Terrace</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.660502,42.0043882,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sheridan Lake by Horizon Realty Group</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6597699,41.9984497,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lincoln Square Commons</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6923739,41.9683257,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sheridan Tower</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6554083,41.9852944,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Covington</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6504617,41.9657403,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Uptown Regency</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.655376,41.974763,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>425 Bloom Townhomes</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.806993,42.200203,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kenmore Place</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6565414,41.9930358,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sheridan Plaza</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6545988,41.9657265,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dakin Court</name>
+        <styleUrl>#icon-1899-795548-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6528061,41.9539752,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Mac</name>
+      <Placemark>
+        <name>East Park Tower Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5845035,41.7999075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Regents Park Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5851669,41.8032188,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shoreland Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5814788,41.7959948,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Algonquin Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5863072,41.8027,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Del Prado</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.583499,41.7994205,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Solstice on the Park Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5859428,41.7935803,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5252 Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5862788,41.799892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>City Hyde Park Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5884355,41.8020993,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>5550 S Dorchester Apartments</name>
+        <styleUrl>#icon-1899-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.5920106,41.7936062,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Unconfirmed/Changes Often</name>
+      <Placemark>
+        <name>Belmont Tower Apartments</name>
+        <styleUrl>#icon-1899-757575-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6426718,41.9402138,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Seven 10 West Apartments</name>
+        <description>Off and on with brokers so always check! Typically an MLS split</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6464374,41.8915476,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1325 N Wells*</name>
+        <description><![CDATA[Double check if working with brokers*<br>Pays is: <br><$2,000: 50%-$195<br>>$2,000: 50%-$395<br>Last confirmed October 3rd 2024]]></description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6341902,41.906511,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Aberdeen West Loop*</name>
+        <description>Leasing is by Cross Street, so always confirm via MLS or with an on-site agent, usually 50% - $150 (11/9/26)</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6545794,41.8827974,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1440 W Fillmore St</name>
+        <description><![CDATA[Base3! Contact Reed, info for Base3 in boutique management tab in vault 50% - $250 <br><br>https://www.1440fillmore.com/floorplans]]></description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.663236,41.868759,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Verdant Apartments</name>
+        <description><![CDATA[Always confirm commission! Check MLS or DMG management<br>https://danielmanagement.com/]]></description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6567628,41.8967894,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>River City Apartments</name>
+        <description>0% until further notice as of 8/15/2025</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.634199,41.871391,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Nelson Apartments</name>
+        <description>Formerly X Chicago, now The Nelson by Cagan- always confirm!</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6455495,41.8638801,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wicker Park Connection</name>
+        <description>Have been working with us recently, but are off and on! Always confirm! (11/9/25)</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6692646,41.9036803,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Avenir*</name>
+        <description>Leasing is done by Cross Street, so check MLS and confirm with an on-site agent commission</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.653728,41.8950052,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Motif on Belden</name>
+        <description>Usually working with us at 50%-$100, but this is one worth always confirming! (11/9/25)</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.7001692,41.9242586,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Grand Logan Lodge*</name>
+        <description>Usually working with us at 50%-$395 but worth confirming each time (11/9/25)</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.7013214,41.915288,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Walton Residence*</name>
+        <description>Double check if working with brokers*</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6256372,41.9002035,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6 Corners Lofts*</name>
+        <description><![CDATA[worked with us in the past but on and off*<br>Studios: $0<br>Convertibles: $350<br>1 beds: $350<br>2 beds: $650]]></description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.7461446,41.9536706,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>606 Blue</name>
+        <description>Not currently working with us but have in the past, check often (11/9/25)</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6823057,41.9139187,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>180 North Jefferson</name>
+        <description>Usually working with us, but off and on with what layouts *Not paying on 2 beds as of 6/14/25 *</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.6429835,41.8854531,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Château on Wells</name>
+        <description>Need to confirm if working with brokers</description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.63379,41.8950793,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[The Field's Lofts]]></name>
+        <description><![CDATA[Most current update is that they are not paying, but they've said it changes based on vacancy, so check in just in case! (11/9/25)   https://showmojo.com/2e84ee007e/listings/mapsearch/p/5404]]></description>
+        <styleUrl>#icon-1899-757575</styleUrl>
+        <Point>
+          <coordinates>
+            -87.727819,41.9322269,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

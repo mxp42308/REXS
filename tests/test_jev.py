@@ -6,27 +6,8 @@ import pytest
 from typesafe_sdk import TypeSafeClient
 
 from rexs.candidates import discover
-from rexs.jev import FEATURES, JevProvider, ProviderError, plan_questions
+from rexs.jev import JevProvider, ProviderError
 from tests.helpers import FixtureProvider, SAMPLE
-
-
-def test_feature_catalog_has_priority_importance_and_evidence_questions():
-    expected = {
-        'space', 'layout', 'bedrooms', 'storage', 'laundry', 'natural_light',
-        'exposure', 'windows', 'views', 'private_outdoor', 'renovation',
-        'finishes', 'flooring', 'ceiling_height', 'air_conditioning', 'heating',
-        'dishwasher', 'kitchen', 'kitchen_storage', 'appliances', 'bathroom',
-        'bathroom_count', 'bathroom_setup', 'gym', 'common_area', 'workspace',
-        'pool', 'shared_outdoor', 'packages', 'staffing', 'controlled_access',
-        'elevator', 'bike_storage', 'neighborhood', 'transit', 'commute', 'lake',
-        'walkability', 'parking', 'pets', 'accessibility',
-    }
-    assert set(FEATURES) == expected
-    questions = plan_questions(discover(SAMPLE, date(2026, 10, 6)))
-    for feature in expected:
-        assert questions[feature + '_priority']['type'] == 'choice'
-        assert questions[feature + '_importance']['type'] == 'score'
-        assert questions[feature + '_evidence']['type'] == 'choice'
 
 
 def test_real_sdk_wire_contract_with_mock_transport(monkeypatch):

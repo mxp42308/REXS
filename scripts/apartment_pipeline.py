@@ -15,9 +15,7 @@ import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import parse_qs, urljoin, urlparse
-
-PARSER_VERSION = '2026.10.06.1'
+from urllib.parse import urljoin, urlparse
 
 
 class Page(HTMLParser):
@@ -29,13 +27,7 @@ class Page(HTMLParser):
         self.script = None
         self.row = None
         self.cell = None
-        self.row_links = None
-        self.table_row_links = []
         self.anchor = None
-        self.items = []
-        self.headings = []
-        self.item = None
-        self.heading = None
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -43,30 +35,18 @@ class Page(HTMLParser):
             self.script = {'attributes': a, 'text': ''}
         elif tag == 'a':
             self.anchor = {'href': a.get('href', ''), 'label': ''}
-            if self.row_links is not None and a.get('href'):
-                self.row_links.append(a['href'])
         elif tag == 'tr':
             self.row = []
-            self.row_links = []
         elif tag in ('td', 'th') and self.row is not None:
             self.cell = ''
-        elif tag == 'li' and self.script is None:
-            self.item = ''
-        elif tag in ('h1', 'h2', 'h3') and self.script is None:
-            self.heading = ''
 
     def handle_data(self, data):
         if self.script is not None:
             self.script['text'] += data
-            return
         if self.cell is not None:
             self.cell += ' ' + data
         if self.anchor is not None:
             self.anchor['label'] += data
-        if self.item is not None:
-            self.item += data
-        if self.heading is not None:
-            self.heading += data
 
     def handle_endtag(self, tag):
         if tag == 'script' and self.script is not None:
@@ -80,19 +60,7 @@ class Page(HTMLParser):
             self.cell = None
         elif tag == 'tr' and self.row is not None:
             self.rows.append(self.row)
-            self.table_row_links.append(self.row_links or [])
             self.row = None
-            self.row_links = None
-        elif tag == 'li' and self.item is not None:
-            text = ' '.join(self.item.split())
-            if text:
-                self.items.append(text)
-            self.item = None
-        elif tag in ('h1', 'h2', 'h3') and self.heading is not None:
-            text = ' '.join(self.heading.split())
-            if text:
-                self.headings.append(text)
-            self.heading = None
 
 
 def number(v):
@@ -118,36 +86,6 @@ def embedded_units(value):
             yield from embedded_units(child)
 
 
-def script_json_values(text, attributes):
-    """Decode JSON and common hydration assignments without evaluating scripts."""
-    text = (text or '').strip()
-    kind = (attributes.get('type') or '').casefold()
-    marker = ' '.join((attributes.get('id') or '', attributes.get('data-state') or '')).casefold()
-    if not text:
-        return []
-    direct = 'json' in kind or text.startswith(('{', '['))
-    hydration = any(word in marker for word in ('next', 'nuxt', 'hydr', 'state', 'data'))
-    inventory = 'apartment_number' in text
-    if direct:
-        try:
-            return [json.loads(text)]
-        except (ValueError, RecursionError):
-            pass
-    if not (hydration or inventory):
-        return []
-    decoder = json.JSONDecoder()
-    values = []
-    for match in re.finditer(r'[\[{]', text):
-        try:
-            value, _end = decoder.raw_decode(text[match.start():])
-        except (ValueError, RecursionError):
-            continue
-        if isinstance(value, (dict, list)):
-            values.append(value)
-            break
-    return values
-
-
 def public_url(base, value):
     if not isinstance(value, str) or not value.strip():
         return None
@@ -155,241 +93,59 @@ def public_url(base, value):
     return u if urlparse(u).scheme in ('http', 'https') else None
 
 
-def _bedrooms(text):
-    if re.search(r'\bstudio\b', text, re.I):
-        return 0
-    match = re.search(r'(\d+(?:\.\d+)?)\s*(?:bed|br|bd|bedroom)s?\b', text, re.I)
-    if not match:
-        return None
-    return int(float(match.group(1)))
-
-
-def _bathrooms(text):
-    match = re.search(r'(\d+(?:\.\d+)?)\s*(?:bath|ba|bathroom)s?\b', text, re.I)
-    return number(match.group(1)) if match else None
-
-
-def _prices(text):
-    amounts = [number(item) for item in re.findall(r'\$\s?([0-9][0-9,]*(?:\.\d+)?)', text)]
-    amounts = [item for item in amounts if item is not None and 300 <= item <= 30000]
-    if not amounts:
-        plain = number(text)
-        if plain is not None and 300 <= plain <= 30000 and not re.search(r'\d+(?:\.\d+)?\s*(?:bed|br|bd|bath|ba)\b', text, re.I):
-            amounts = [plain]
-    if not amounts:
-        return None, None
-    return min(amounts), max(amounts)
-
-
-def _clean(text):
-    return ' '.join(re.sub(r'<[^>]+>', ' ', text).split())
-
-
-def visible_units(text, url):
-    """Units written in the page, not only one embedded JSON inventory format."""
-    found = []
-    for row in re.finditer(r'<tr[^>]*availability_item[^>]*>(.*?)</tr>', text, re.I | re.S):
-        cells = [_clean(cell) for cell in re.findall(r'<td[^>]*>(.*?)</td>', row.group(1), re.I | re.S)]
-        label = ' '.join(cells)
-        bedrooms = _bedrooms(label)
-        if bedrooms is None:
-            continue
-        low, high = _prices(label)
-        availability = next((cell for cell in cells if re.search(r'availab|now|immediate|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec', cell, re.I)), None)
-        found.append({
-            'unit_number': cells[0] if cells else None,
-            'unit_url': None,
-            'floorplan': cells[0] if cells else None,
-            'bedrooms': bedrooms,
-            'bathrooms': _bathrooms(label),
-            'sqft': None,
-            'advertised_min': low,
-            'advertised_max': high,
-            'availability_display': availability,
-            'lease_start_min': None,
-            'lease_start_max': None,
-        })
-    for article in re.finditer(r'<article\b([^>]*)>(.*?)</article>', text, re.I | re.S):
-        attrs = dict(re.findall(r'([\w:-]+)="([^"]*)"', article.group(1)))
-        variant = attrs.get('data-variant') or attrs.get('data-gtm-name') or ''
-        bedrooms = _bedrooms(variant)
-        if bedrooms is None and attrs.get('data-dimension6'):
-            bedrooms = number(attrs.get('data-dimension6'))
-            bedrooms = int(bedrooms) if isinstance(bedrooms, float) and bedrooms.is_integer() else bedrooms
-        if not isinstance(bedrooms, int):
-            continue
-        when = attrs.get('data-dimension9') or ''
-        low, high = _prices(attrs.get('data-price') or '')
-        link = re.search(r'href="([^"]+)"', article.group(2), re.I)
-        found.append({
-            'unit_number': (attrs.get('data-gtm-name') or variant or 'Unit')[:80],
-            'unit_url': public_url(url, link.group(1)) if link else None,
-            'floorplan': variant or None,
-            'bedrooms': bedrooms,
-            'bathrooms': _bathrooms(variant) or number(attrs.get('data-dimension7')),
-            'sqft': None,
-            'advertised_min': low,
-            'advertised_max': high,
-            'availability_display': 'Available now' if re.fullmatch(r'now|immediate|available(?:\s+now)?', when, re.I) else (when or None),
-            'lease_start_min': None if re.fullmatch(r'now|immediate|available(?:\s+now)?', when, re.I) else (when or None),
-            'lease_start_max': None,
-        })
-    return found
-
-
-def _header_key(value):
-    return re.sub(r'[^a-z0-9]', '', (value or '').casefold())
-
-
-def table_units(page, url):
-    """Normalize ordinary and RentCafe-style inventory tables by their headers."""
-    aliases = {
-        'unit': {'unit', 'unitnumber', 'apartment', 'apartmentnumber', 'residence'},
-        'floorplan': {'floorplan', 'plan', 'layout'},
-        'bedrooms': {'bed', 'beds', 'bedroom', 'bedrooms'},
-        'bathrooms': {'bath', 'baths', 'bathroom', 'bathrooms'},
-        'sqft': {'sqft', 'squarefeet', 'size'},
-        'rent': {'rent', 'price', 'monthlyrent'},
-        'availability': {'availability', 'available', 'availabledate', 'moveindate'},
-    }
-    header = None
-    observations = []
-    for index, cells in enumerate(page.rows):
-        keys = [_header_key(cell) for cell in cells]
-        candidate = {
-            field: next((i for i, key in enumerate(keys) if key in names), None)
-            for field, names in aliases.items()
-        }
-        if candidate['unit'] is not None and (
-            candidate['rent'] is not None or candidate['availability'] is not None
-        ):
-            header = candidate
-            continue
-        if not header or not cells:
-            continue
-        def cell(field):
-            position = header.get(field)
-            return cells[position] if position is not None and position < len(cells) else None
-        unit_number = cell('unit')
-        if not unit_number or _header_key(unit_number) in aliases['unit']:
-            continue
-        label = ' '.join(cells)
-        low, high = _prices(cell('rent') or '')
-        bedrooms = _bedrooms(cell('bedrooms') or label)
-        floorplan = cell('floorplan')
-        if bedrooms is None:
-            bedrooms = _bedrooms(floorplan or '')
-        links = page.table_row_links[index] if index < len(page.table_row_links) else []
-        public_links = [public_url(url, link) for link in links]
-        public_links = [link for link in public_links if link]
-        leasing = next((link for link in public_links if 'onlineleasing' in link.casefold() or 'securecafe' in link.casefold()), None)
-        unit_url = next((link for link in public_links if link != leasing), None) or url
-        query = parse_qs(urlparse(leasing or '').query)
-        locator = {
-            key: query[key][0]
-            for key in ('UnitID', 'FloorPlanID', 'myOlePropertyId')
-            if query.get(key)
-        }
-        sqft = number(cell('sqft'))
-        observations.append({
-            'unit_number': str(unit_number).strip(),
-            'unit_url': unit_url,
-            'floorplan': floorplan,
-            'bedrooms': bedrooms,
-            'bathrooms': _bathrooms(cell('bathrooms') or label),
-            'sqft': sqft,
-            'advertised_min': low,
-            'advertised_max': high,
-            'availability_display': cell('availability'),
-            'lease_start_min': None,
-            'lease_start_max': None,
-            'leasing_options_url': leasing,
-            'unit_locator': locator or {'unit_number': str(unit_number).strip()},
-            'link_kind': 'inventory_record' if unit_url == url else 'floorplan',
-            'adapter_id': 'rentcafe_table' if leasing else 'visible_inventory_table',
-        })
-    return observations
-
-
-def parse_html(raw, url, retrieved_at=None):
-    """Read one saved or downloaded page. This does not decide whether a unit fits a brief."""
-    if isinstance(raw, str):
-        raw = raw.encode()
+def extract(args):
+    raw = Path(args.html).read_bytes()
     page = Page()
     page.feed(raw.decode('utf-8-sig', errors='replace'))
     observations = []
     errors = []
-    adapters = set()
     for index, script in enumerate(page.scripts):
         attrs = script['attributes']
         text = script['text'].strip()
-        values = script_json_values(text, attrs)
-        if not values:
-            if ('json' in (attrs.get('type') or '').casefold() or text.startswith(('{', '['))) and text:
-                errors.append({'script_index': index, 'reason': 'JSON payload could not be decoded'})
+        if 'json' not in attrs.get('type', '') and not text.startswith(('{', '[')):
             continue
-        for data in values:
-            for u in embedded_units(data):
-                price = u.get('price_entity') or {}
-                lease = u.get('lease_link_data') or {}
-                if not isinstance(price, dict): price = {}
-                if not isinstance(lease, dict): lease = {}
-                adapters.add('embedded_apartment_number')
-                observations.append({
-                    'unit_number': str(u['apartment_number']),
-                    'unit_url': public_url(url, u.get('permalink')),
-                    'floorplan': u.get('floorplan_title'),
-                    'bedrooms': 0 if str(u.get('bedrooms', '')).lower() == 'studio' else number(u.get('bedrooms')),
-                    'bathrooms': number(u.get('bathrooms')),
-                    'sqft': number(u.get('square_feet')),
-                    'advertised_min': number(u.get('rent_min')),
-                    'advertised_max': number(u.get('rent_max')),
-                    'pricing_reflects_fees': price.get('pricingReflectFees'),
-                    'pricing_date': price.get('date'),
-                    'lease_term_months': number(price.get('term')),
-                    'availability_display': u.get('available_display'),
-                    'lease_start_min': lease.get('start_date'),
-                    'lease_start_max': lease.get('end_date'),
-                    'unit_locator': {'unit_number': str(u['apartment_number'])},
-                    'link_kind': 'unit_page' if public_url(url, u.get('permalink')) else 'inventory_record',
-                    'adapter_id': 'embedded_apartment_number',
-                    'script_index': index,
-                })
-    visible = visible_units(raw.decode('utf-8-sig', errors='replace'), url)
-    for item in visible:
-        item['adapter_id'] = 'visible_markup'
-        item['unit_locator'] = {'unit_number': item.get('unit_number')}
-    if visible:
-        adapters.add('visible_markup')
-    tables = table_units(page, url)
-    adapters.update(item['adapter_id'] for item in tables)
-    observations.extend(visible)
-    observations.extend(tables)
-    for observation in observations:
-        observation.setdefault('source_url', url)
+        try:
+            data = json.loads(text)
+        except (ValueError, RecursionError) as e:
+            errors.append({'script_index': index, 'reason': str(e)[:120]})
+            continue
+        for u in embedded_units(data):
+            price = u.get('price_entity') or {}
+            lease = u.get('lease_link_data') or {}
+            if not isinstance(price, dict): price = {}
+            if not isinstance(lease, dict): lease = {}
+            observations.append({
+                'unit_number': str(u['apartment_number']),
+                'unit_url': public_url(args.url, u.get('permalink')),
+                'floorplan': u.get('floorplan_title'),
+                'bedrooms': 0 if str(u.get('bedrooms', '')).lower() == 'studio' else number(u.get('bedrooms')),
+                'bathrooms': number(u.get('bathrooms')),
+                'sqft': number(u.get('square_feet')),
+                'advertised_min': number(u.get('rent_min')),
+                'advertised_max': number(u.get('rent_max')),
+                'pricing_reflects_fees': price.get('pricingReflectFees'),
+                'pricing_date': price.get('date'),
+                'lease_term_months': number(price.get('term')),
+                'availability_display': u.get('available_display'),
+                'lease_start_min': lease.get('start_date'),
+                'lease_start_max': lease.get('end_date'),
+                'script_index': index,
+            })
     # Deduplicate identical observations; preserve conflicts for reconciliation.
     observations = list({json.dumps(x, sort_keys=True): x for x in observations}.values())
     result = {
-        'source_url': url,
-        'retrieved_at': retrieved_at,
+        'source_url': args.url,
+        'retrieved_at': args.retrieved_at,
         'parsed_at': dt.datetime.now(dt.timezone.utc).isoformat(),
-        'parser_version': PARSER_VERSION,
         'content_sha256': hashlib.sha256(raw).hexdigest(),
         'observations': observations,
-        'adapters_selected': sorted(adapters),
         'visible_table_rows': page.rows,
-        'feature_lines': (page.items + page.headings)[:80],
-        'discovered_links': [{'url': public_url(url, href), 'label': ' '.join(label.split())} for href, label in ((x.get('href') or '', x.get('label') or '') for x in page.links) if re.search(r'unit|floor.?plan|availab|amenit|faq|feature|parking|communit', href + label, re.I)],
+        'discovered_links': [{'url': public_url(args.url, x['href']), 'label': ' '.join(x['label'].split())} for x in page.links if re.search(r'unit|floor.?plan|availab|amenit|faq', x['href'] + x['label'], re.I)],
         'parse_errors': errors,
-        'limitations': ['Local parse only; supply original retrieval time separately.', 'Rendered-only and undocumented network inventories still require a separately captured source adapter.', 'Zero extracted records does not prove zero availability.', 'No pricing, laundry, date or client-fit verification performed.'],
+        'limitations': ['Local parse only; supply original retrieval time separately.', 'Supported embedded inventory adapter only; other hydration formats and visible tables require site-specific parsing.', 'Zero extracted records does not prove zero availability.', 'No pricing, laundry, date or client-fit verification performed.'],
     }
-    return result
-
-
-def extract(args):
-    result = parse_html(Path(args.html).read_bytes(), args.url, args.retrieved_at)
     Path(args.out).write_text(json.dumps(result, indent=2) + '\n')
-    print(json.dumps({'observations': len(result['observations']), 'table_rows': len(result['visible_table_rows']), 'out': args.out}))
+    print(json.dumps({'observations': len(observations), 'table_rows': len(page.rows), 'out': args.out}))
 
 
 def schema_check(value, spec, path='$'):

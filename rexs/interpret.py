@@ -3,6 +3,7 @@ from zoneinfo import ZoneInfo
 
 from .candidates import discover
 from .jev import FEATURES, plan_questions, validate_answers
+from .locations_align import align_location_records
 from .models import Budget, Feature, Location, MoveIn, Requirement, SearchCriteria, UnitOption, Value
 
 # Initial operational threshold, not a claim of measured model accuracy.
@@ -54,6 +55,13 @@ def interpret(text, provider, today=None):
         k='location_'+x.id
         if answer(k)!='context' or uncertain(k):
             locations.append(Location(name=x.value,role=answer(k),evidence=x.evidence,confidence=confidence(k),needs_review=uncertain(k) or answer(k)=='unclear'))
+    before_desired={l.name for l in locations if l.role=='desired'}
+    locations=align_location_records(locations)
+    after_desired={l.name for l in locations if l.role=='desired'}
+    if before_desired - after_desired:
+        notes.append('Some place mentions could not be matched to your property-network location labels and were kept for review only: '+', '.join(sorted(before_desired-after_desired))+'.')
+    if after_desired:
+        notes.append('Location focus aligned to property network labels: '+', '.join(sorted(after_desired))+'.')
     requirements=[]
     for x in c['sentences']:
         keys=[x.id+'_priority',x.id+'_topic',x.id+'_importance']
@@ -74,6 +82,7 @@ def interpret(text, provider, today=None):
         'threshold_status':'Initial heuristic; evaluate against real labeled calls before treating as calibrated.',
         'unknown_evidence':'Retain as a pending lead; never translate missing information into unmet.',
         'hard_exclusion':'Requires confident explicit hard requirement and supported evidence of failure.',
-        'ranking':'Evidence-supported preferences only; report evidence coverage alongside score.',
+        'ranking':'Unit fit is 0-100 after live site reads; 100 is a perfect observed fit to stated constraints.',
         'publication':'This file is search criteria, not a validated apartment handoff or proof of fit.',
+        'location_alignment':'Desired locations are mapped onto property-registry neighborhood labels before inventory scan.',
     },review_notes=notes,usage=usage,judgments=answers)

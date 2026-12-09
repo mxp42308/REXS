@@ -4,4 +4,12 @@ __pycache__/
 .env
 .env.*
 !.env.example
+data/geocode-cache.json
 artifacts/
+.playwright-browsers/
+data/scrape-cache/
+data/property-memory/
+browsers/
+.audit/
+*.zip
+.DS_Store

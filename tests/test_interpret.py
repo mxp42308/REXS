@@ -67,6 +67,22 @@ def test_lowercase_neighborhoods_and_alternatives():
     assert all(text[x.evidence.start:x.evidence.end]==x.value for x in c)
 
 
+def test_looking_at_lists_and_registry_labels():
+    text='Looking at river north, fultpon market, loop, west loop. Close to the loop near wacker dr.'
+    found={x.value.casefold() for x in locations(text)}
+    assert {'river north','fultpon market','west loop','loop','wacker dr'} <= found
+    assert all(text[x.evidence.start:x.evidence.end]==x.value for x in locations(text))
+
+
+def test_mid_month_date_candidates():
+    text='Moving Dec 1 - mid feb'
+    values=dates(text,date(2026,11,15))
+    assert [x.evidence.text for x in values]==['Dec 1','mid feb']
+    assert values[0].value['date']=='2026-12-01'
+    # No silent year rollover: mid feb uses the current Chicago year and stays reviewable.
+    assert values[1].value=={'date':'2026-02-15','year_inferred':True}
+
+
 @pytest.mark.parametrize('override',[
     {'choice':'invented_value'}, {'confidence':float('nan')}, {'confidence':True}, {'type':'noul'},
 ])

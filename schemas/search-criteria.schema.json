@@ -472,6 +472,7 @@
     "laundry": {
       "enum": [
         "in_unit_required",
+        "in_unit_preferred",
         "shared_acceptable",
         "no_preference",
         "unspecified"

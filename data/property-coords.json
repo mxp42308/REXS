@@ -1,0 +1,2652 @@
+{
+"prop_005da56e39454709197d": {
+"address": "165 W Superior St, Chicago, IL 60654, USA",
+"label": "165, West Superior Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8953859,
+"lng": -87.633528,
+"source": "chicago_property_map_kml"
+},
+"prop_01f65e38e50914c8f66b": {
+"address": "",
+"label": "Lake Meadows",
+"lat": 41.8352439,
+"lng": -87.6165933,
+"source": "chicago_property_map_kml"
+},
+"prop_02192f76687e480e4a20": {
+"address": "1212 S Michigan Ave, Chicago, IL 60605, USA",
+"label": "1212 South Michigan, 1212, South Michigan Avenue, Central Station, South Loop, Near South Side, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.8669892,
+"lng": -87.6245727,
+"source": "chicago_property_map_kml"
+},
+"prop_022f0af03ea365b4fd03": {
+"address": "",
+"label": "Two West",
+"lat": 41.8993923,
+"lng": -87.6287529,
+"source": "chicago_property_map_kml"
+},
+"prop_0473cba53282ad1b0494": {
+"address": "",
+"label": "The Wilmore*",
+"lat": 41.9656183,
+"lng": -87.6564954,
+"source": "chicago_property_map_kml"
+},
+"prop_060e911dfdc966af4fb7": {
+"address": "",
+"label": "1400 Wabash*",
+"lat": 41.863987,
+"lng": -87.626135,
+"source": "chicago_property_map_kml"
+},
+"prop_06914c258d84963b82c6": {
+"address": "",
+"label": "Park Heights by the Lake Apartments",
+"lat": 41.7732124,
+"lng": -87.5705294,
+"source": "chicago_property_map_kml"
+},
+"prop_06ad073ac9922d994b69": {
+"address": "",
+"label": "Oak Park City Apartments",
+"lat": 41.8880808,
+"lng": -87.7919801,
+"source": "chicago_property_map_kml"
+},
+"prop_0a91ac6ed5a664d1741a": {
+"address": "1380 E Hyde Park Blvd, Chicago, IL 60615, USA",
+"label": "Madison Park Apartments, 1380, East Hyde Park Boulevard, Kenwood, Chicago, Hyde Park Township, Cook County, Illinois, 60615, United States",
+"lat": 41.8026945,
+"lng": -87.5923255
+},
+"prop_0af1c5dafe7d026b1196": {
+"address": "",
+"label": "871 N. Franklin",
+"lat": 41.8987195,
+"lng": -87.6355248,
+"source": "chicago_property_map_kml"
+},
+"prop_0af3c8f983c450f0261c": {
+"address": "555 W Kinzie St, Chicago, IL 60654, USA",
+"label": "Alta at K Station, 555, West Kinzie Street, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.8886183,
+"lng": -87.6423248
+},
+"prop_0af8c5e0e2a3180f725b": {
+"address": "",
+"label": "777 South State",
+"lat": 41.8719985,
+"lng": -87.6271912,
+"source": "chicago_property_map_kml"
+},
+"prop_0d1c29f47394a626dca8": {
+"address": "233 E Wacker Dr, Chicago, IL 60601, USA",
+"label": "233, East Upper Wacker Drive, New East Side, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60601, United States",
+"lat": 41.8877621,
+"lng": -87.6212873,
+"source": "chicago_property_map_kml"
+},
+"prop_0d38d09a3288628a8f4a": {
+"address": "",
+"label": "AMLI at Seven Bridges",
+"lat": 41.7670307,
+"lng": -88.0714146,
+"source": "chicago_property_map_kml"
+},
+"prop_0e6aee269e84abb6bbe0": {
+"address": "2111 S Wabash Ave, Chicago, IL 60616, USA",
+"label": "Aspire, 2111, South Wabash Avenue, Motor Row, Near South Side, Chicago, South Chicago Township, Cook County, Illinois, 60616, United States",
+"lat": 41.8538215,
+"lng": -87.6253088,
+"source": "chicago_property_map_kml"
+},
+"prop_0f72a054f6b03f305258": {
+"address": "",
+"label": "The Residences at Addison & Clark",
+"lat": 41.9472217,
+"lng": -87.6555318,
+"source": "chicago_property_map_kml"
+},
+"prop_0fd0d3cc598c05a21395": {
+"address": "",
+"label": "Motif on Belden",
+"lat": 41.9242586,
+"lng": -87.7001692,
+"source": "chicago_property_map_kml"
+},
+"prop_0fee1d6196ae6b6a70ca": {
+"address": "",
+"label": "Xavier Apartments*",
+"lat": 41.9035095,
+"lng": -87.6441958,
+"source": "chicago_property_map_kml"
+},
+"prop_1029332f07bf2200b8cb": {
+"address": "6700 S Oglesby Ave, Chicago, IL 60649, USA",
+"label": "Oglesby Towers, 6700, South Oglesby Avenue, O'Keeffe, South Shore, Chicago, Hyde Park Township, Cook County, Illinois, 60649, United States",
+"lat": 41.7732431,
+"lng": -87.5687052
+},
+"prop_1100680f42cc3b898d72": {
+"address": "",
+"label": "The Seneca Apartments",
+"lat": 41.8986235,
+"lng": -87.6213761,
+"source": "chicago_property_map_kml"
+},
+"prop_130cc2b69e61f35e15af": {
+"address": "",
+"label": "Winthrop Place Apartments",
+"lat": 41.9930873,
+"lng": -87.6584897,
+"source": "chicago_property_map_kml"
+},
+"prop_13687281168a789bb06d": {
+"address": "",
+"label": "Galewood Residences",
+"lat": 41.909599,
+"lng": -87.803501,
+"source": "chicago_property_map_kml"
+},
+"prop_13976bc8d67984288ed1": {
+"address": "",
+"label": "Residences at 8 East Huron",
+"lat": 41.8950138,
+"lng": -87.6279149,
+"source": "chicago_property_map_kml"
+},
+"prop_13f161021003a0968969": {
+"address": "",
+"label": "Halsted Flats",
+"lat": 41.9505804,
+"lng": -87.6498149,
+"source": "chicago_property_map_kml"
+},
+"prop_159b028d9da41c29cbdf": {
+"address": "",
+"label": "14 West Elm Apartments*",
+"lat": 41.9034009,
+"lng": -87.6292457,
+"source": "chicago_property_map_kml"
+},
+"prop_15a92fc6a21526659194": {
+"address": "11 S Green St, Chicago, IL 60607, USA",
+"label": "Gateway West Loop, 11, South Green Street, Greektown, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8815112,
+"lng": -87.6482858,
+"source": "chicago_property_map_kml"
+},
+"prop_16558f0ae23d26811aad": {
+"address": "",
+"label": "SKY55",
+"lat": 41.8660784,
+"lng": -87.6237511,
+"source": "chicago_property_map_kml"
+},
+"prop_1659f1c8a42f999324e5": {
+"address": "",
+"label": "State and Grand by Greystar",
+"lat": 41.8910439,
+"lng": -87.6276558,
+"source": "chicago_property_map_kml"
+},
+"prop_16edddadbaa876c7b5ad": {
+"address": "",
+"label": "NEMA Chicago",
+"lat": 41.8670156,
+"lng": -87.6233731,
+"source": "chicago_property_map_kml"
+},
+"prop_173fb04a424fa9141f23": {
+"address": "",
+"label": "Somerset Place Apartments",
+"lat": 41.9736605,
+"lng": -87.6545301,
+"source": "chicago_property_map_kml"
+},
+"prop_18c0a9e57a861636875c": {
+"address": "",
+"label": "NoCa Blu",
+"lat": 41.9240722,
+"lng": -87.6975631,
+"source": "chicago_property_map_kml"
+},
+"prop_1a1f7e5d1234c09f12fe": {
+"address": "",
+"label": "415 Premier Apartments",
+"lat": 42.0196286,
+"lng": -87.6748255,
+"source": "chicago_property_map_kml"
+},
+"prop_1aa8c735fc8c3936ca01": {
+"address": "11 S Green St, Chicago, IL 60607, USA",
+"label": "Gateway West Loop, 11, South Green Street, Greektown, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8814859,
+"lng": -87.6481994
+},
+"prop_1bafcbacfafd78a31552": {
+"address": "1464 S Michigan Ave, Chicago, IL 60605, USA",
+"label": "Marquee Michigan Avenue, 1454-1464, South Michigan Avenue, Central Station, South Loop, Near South Side, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.862213,
+"lng": -87.6245261
+},
+"prop_1bc8bd02b31c037bb69e": {
+"address": "",
+"label": "Grace Shores Apartments",
+"lat": 41.951771,
+"lng": -87.6466677,
+"source": "chicago_property_map_kml"
+},
+"prop_1c7eedce461a132474ca": {
+"address": "750 N Dearborn St, Chicago, IL 60654, USA",
+"label": "750, North Dearborn Street, Magnificent Mile, Gold Coast, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8963098,
+"lng": -87.6303732,
+"source": "chicago_property_map_kml"
+},
+"prop_1ced270d7ee9acd47b85": {
+"address": "",
+"label": "Arco Old Town",
+"lat": 41.9109217,
+"lng": -87.636807,
+"source": "chicago_property_map_kml"
+},
+"prop_1d2c2775eed75c4a6d22": {
+"address": "",
+"label": "Sheridan Terrace",
+"lat": 42.0043882,
+"lng": -87.660502,
+"source": "chicago_property_map_kml"
+},
+"prop_1dc2912d42efbdcba28e": {
+"address": "",
+"label": "Lilac Station",
+"lat": 41.8863299,
+"lng": -88.0181688,
+"source": "chicago_property_map_kml"
+},
+"prop_1dda0261d8391054cf26": {
+"address": "",
+"label": "Parc Huron",
+"lat": 41.8943395,
+"lng": -87.6413504,
+"source": "chicago_property_map_kml"
+},
+"prop_1f2a8ad690c525f48e17": {
+"address": "",
+"label": "North 680",
+"lat": 42.0745425,
+"lng": -88.0600906,
+"source": "chicago_property_map_kml"
+},
+"prop_1f72ecb96f1bbb6c2598": {
+"address": "",
+"label": "Foundry",
+"lat": 41.9076922,
+"lng": -87.6515047,
+"source": "chicago_property_map_kml"
+},
+"prop_213eb66b38e9aef92329": {
+"address": "",
+"label": "The Teller House",
+"lat": 41.9688507,
+"lng": -87.6592246,
+"source": "chicago_property_map_kml"
+},
+"prop_220e864e62c5a336f92c": {
+"address": "",
+"label": "The Morgan at Loyola Station",
+"lat": 41.9951095,
+"lng": -87.6596863,
+"source": "chicago_property_map_kml"
+},
+"prop_221b41d4e150a6cf5967": {
+"address": "",
+"label": "Kingsbury Plaza",
+"lat": 41.8909068,
+"lng": -87.6401544,
+"source": "chicago_property_map_kml"
+},
+"prop_251f37d5a57beabdf975": {
+"address": "",
+"label": "Eight Eleven Uptown",
+"lat": 41.9625802,
+"lng": -87.6502906,
+"source": "chicago_property_map_kml"
+},
+"prop_2662c7e780c829abc1ee": {
+"address": "",
+"label": "5252 Apartments",
+"lat": 41.799892,
+"lng": -87.5862788,
+"source": "chicago_property_map_kml"
+},
+"prop_26a5ebe78d7bfebf7c4b": {
+"address": "",
+"label": "Wicker Park Connection",
+"lat": 41.9036803,
+"lng": -87.6692646,
+"source": "chicago_property_map_kml"
+},
+"prop_289a9e5140dc16573145": {
+"address": "",
+"label": "100 Forest Place",
+"lat": 41.8891988,
+"lng": -87.8003017,
+"source": "chicago_property_map_kml"
+},
+"prop_29f2e79afb0834a1d2f6": {
+"address": "",
+"label": "Eleven Thirty",
+"lat": 41.868698,
+"lng": -87.6245008,
+"source": "chicago_property_map_kml"
+},
+"prop_2a34cc852dc98c48e39f": {
+"address": "",
+"label": "1333 Wabash (One333)",
+"lat": 41.8647489,
+"lng": -87.6254719,
+"source": "chicago_property_map_kml"
+},
+"prop_2a43300b4ea3875921e1": {
+"address": "910 W Huron St, Chicago, IL 60642, USA",
+"label": "910, West Huron Street, River West, West Town, Chicago, West Chicago Township, Cook County, Illinois, 60642, United States",
+"lat": 41.8953115,
+"lng": -87.650445,
+"source": "chicago_property_map_kml"
+},
+"prop_2a646a453411e43aab61": {
+"address": "",
+"label": "Niche 905",
+"lat": 41.8991139,
+"lng": -87.6369675,
+"source": "chicago_property_map_kml"
+},
+"prop_2b81f4f6dbbbfaa24bc0": {
+"address": "",
+"label": "1728 W Division St",
+"lat": 41.9035601,
+"lng": -87.6711194,
+"source": "chicago_property_map_kml"
+},
+"prop_2be234b9ac9b4d3939e8": {
+"address": "221 W Hubbard St, Chicago, IL 60654, USA",
+"label": "221, West Hubbard Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8899083,
+"lng": -87.6350694,
+"source": "chicago_property_map_kml"
+},
+"prop_2d631582fe5a122bdc27": {
+"address": "",
+"label": "Elmhurst Terrace",
+"lat": 41.8912408,
+"lng": -87.9578581,
+"source": "chicago_property_map_kml"
+},
+"prop_2e2e86580634b686f485": {
+"address": "",
+"label": "Paper Box Lofts",
+"lat": 41.8921656,
+"lng": -87.6333678,
+"source": "chicago_property_map_kml"
+},
+"prop_2e3e6428c3e3a4405fdf": {
+"address": "",
+"label": "The Row Fulton Market Pre-Leasing Center",
+"lat": 41.8868754,
+"lng": -87.6518171,
+"source": "chicago_property_map_kml"
+},
+"prop_2edccc1bd728659c22a9": {
+"address": "5254 S Dorchester Ave, Chicago, IL 60615, USA",
+"label": "The Versailles, 5254, South Dorchester Avenue, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60615, United States",
+"lat": 41.7997873,
+"lng": -87.5919965
+},
+"prop_300091f368a797e86812": {
+"address": "",
+"label": "OneEleven",
+"lat": 41.8866967,
+"lng": -87.6316405,
+"source": "chicago_property_map_kml"
+},
+"prop_30110227ec270df6f4bf": {
+"address": "",
+"label": "Than Tower",
+"lat": 41.9073428,
+"lng": -87.6381811,
+"source": "chicago_property_map_kml"
+},
+"prop_30164089bcd0a19c5f58": {
+"address": "",
+"label": "The Harry Frank Building",
+"lat": 41.9689431,
+"lng": -87.6779053,
+"source": "chicago_property_map_kml"
+},
+"prop_308006909b45dc8ca0c3": {
+"address": "61 E 21st St, Chicago, IL 60616, USA",
+"label": "61, East 21st Street, Motor Row, Near South Side, Chicago, South Chicago Township, Cook County, Illinois, 60616, United States",
+"lat": 41.85399,
+"lng": -87.6247321,
+"source": "chicago_property_map_kml"
+},
+"prop_315e00d44b596510de0b": {
+"address": "",
+"label": "Triangle Square Apartments",
+"lat": 41.9212336,
+"lng": -87.6714635,
+"source": "chicago_property_map_kml"
+},
+"prop_325652e8a6437b5e03aa": {
+"address": "",
+"label": "Sage West Loop Apartments*",
+"lat": 41.8767593,
+"lng": -87.6535914,
+"source": "chicago_property_map_kml"
+},
+"prop_32cc1c29d4f7f32241d5": {
+"address": "",
+"label": "Luxe Logan Square",
+"lat": 41.9173536,
+"lng": -87.6902787,
+"source": "chicago_property_map_kml"
+},
+"prop_3391c6cd1e8d04d6de4e": {
+"address": "",
+"label": "The Van Buren",
+"lat": 41.8768963,
+"lng": -87.647523,
+"source": "chicago_property_map_kml"
+},
+"prop_342552b2c675b9c9cfc7": {
+"address": "",
+"label": "Prairie Shores",
+"lat": 41.8409896,
+"lng": -87.616882,
+"source": "chicago_property_map_kml"
+},
+"prop_35e35c449c0616871317": {
+"address": "",
+"label": "Lincoln Square Commons",
+"lat": 41.9683257,
+"lng": -87.6923739,
+"source": "chicago_property_map_kml"
+},
+"prop_3615e33f1bc7ce75dfea": {
+"address": "",
+"label": "Park Shores",
+"lat": 41.9600531,
+"lng": -87.6553,
+"source": "chicago_property_map_kml"
+},
+"prop_370b2b34431561db7bc3": {
+"address": "",
+"label": "The 450 Apartments",
+"lat": 41.849261,
+"lng": -88.0249073,
+"source": "chicago_property_map_kml"
+},
+"prop_3818486852a5cbd519d2": {
+"address": "",
+"label": "Wells Place Apartments",
+"lat": 41.8713205,
+"lng": -87.6334296,
+"source": "chicago_property_map_kml"
+},
+"prop_389dbb5b6ecd70ed9781": {
+"address": "",
+"label": "City Hyde Park Apartments",
+"lat": 41.8020993,
+"lng": -87.5884355,
+"source": "chicago_property_map_kml"
+},
+"prop_38aa68e8223111d6f0c5": {
+"address": "",
+"label": "The Jax",
+"lat": 41.8779903,
+"lng": -87.6584448,
+"source": "chicago_property_map_kml"
+},
+"prop_38f14a96110c7533f2d3": {
+"address": "",
+"label": "Albion Oak Park",
+"lat": 41.8887992,
+"lng": -87.8004482,
+"source": "chicago_property_map_kml"
+},
+"prop_39468b61dcfa1070d68c": {
+"address": "",
+"label": "Sheridan Glen",
+"lat": 41.9921065,
+"lng": -87.655835,
+"source": "chicago_property_map_kml"
+},
+"prop_3af995787270b6b261e4": {
+"address": "",
+"label": "2555 N Clark",
+"lat": 41.929697,
+"lng": -87.6421578,
+"source": "chicago_property_map_kml"
+},
+"prop_3c5a05c508d68915a924": {
+"address": "",
+"label": "Axis Apartments & Lofts",
+"lat": 41.8941283,
+"lng": -87.6164365,
+"source": "chicago_property_map_kml"
+},
+"prop_3c920964d0af229c84a7": {
+"address": "",
+"label": "The Bachelor*",
+"lat": 41.9655765,
+"lng": -87.6591815,
+"source": "chicago_property_map_kml"
+},
+"prop_3d9b82df1380b463c8fc": {
+"address": "",
+"label": "Regents Park Apartments",
+"lat": 41.8032188,
+"lng": -87.5851669,
+"source": "chicago_property_map_kml"
+},
+"prop_3ebba96c60b1a25ed891": {
+"address": "",
+"label": "Belmont Tower Apartments",
+"lat": 41.9402138,
+"lng": -87.6426718,
+"source": "chicago_property_map_kml"
+},
+"prop_3fe407253793836e035d": {
+"address": "",
+"label": "Optima Lakeview",
+"lat": 41.9447193,
+"lng": -87.6459462,
+"source": "chicago_property_map_kml"
+},
+"prop_402672b20541cbabb42f": {
+"address": "808 N Wells St, Chicago, IL 60610, USA",
+"label": "AMLI 808, 808, North Wells Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60610, United States",
+"lat": 41.8970541,
+"lng": -87.6343798,
+"source": "chicago_property_map_kml"
+},
+"prop_40bb4b375f130f0bcb64": {
+"address": "20 N Aberdeen St, Chicago, IL 60607, USA",
+"label": "The Aberdeen, 20-22, North Aberdeen Street, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8823467,
+"lng": -87.6546858
+},
+"prop_418ddca8ae5dcc06340f": {
+"address": "205 S Peoria St, Chicago, IL 60607, USA",
+"label": "AMLI West Loop, 205, South Peoria Street, Greektown, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8789973,
+"lng": -87.6493973,
+"source": "chicago_property_map_kml"
+},
+"prop_41b9c01e5ea55eb39876": {
+"address": "",
+"label": "Stewart School Lofts",
+"lat": 41.9643936,
+"lng": -87.6557998,
+"source": "chicago_property_map_kml"
+},
+"prop_41ef33f9c95b1c12b14a": {
+"address": "5500 S Shore Dr, Chicago, IL 60637, USA",
+"label": "Flamingo Apartments, 5500, South Shore Drive, East Hyde Park, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60637, United States",
+"lat": 41.7946388,
+"lng": -87.5809315
+},
+"prop_42ba55dea5dbe5db5942": {
+"address": "347 W Chestnut St, Chicago, IL 60610, USA",
+"label": "NEXT Chestnut, 347, West Chestnut Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60610, United States",
+"lat": 41.8979847,
+"lng": -87.6375246,
+"source": "chicago_property_map_kml"
+},
+"prop_42c3d4d59c2d0c6549ff": {
+"address": "",
+"label": "The Treehouse of Schaumburg Luxury Apartments",
+"lat": 42.0727635,
+"lng": -88.0530844,
+"source": "chicago_property_map_kml"
+},
+"prop_42cfee71f1bd1dbce46f": {
+"address": "",
+"label": "Evanston Gateway",
+"lat": 42.0199314,
+"lng": -87.6764353,
+"source": "chicago_property_map_kml"
+},
+"prop_45e9bc6da5b7706a594a": {
+"address": "182 W Lake St, Chicago, IL 60601, USA",
+"label": "Century Tower, 182, West Lake Street, Theatre District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60606, United States",
+"lat": 41.8860334,
+"lng": -87.6337578,
+"source": "chicago_property_map_kml"
+},
+"prop_473ceaf80c76c61729b5": {
+"address": "215 W Lake St, Chicago, IL 60606, USA",
+"label": "215, West Lake Street, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60606, United States",
+"lat": 41.8855103,
+"lng": -87.6346665,
+"source": "chicago_property_map_kml"
+},
+"prop_47feded064041f7861a0": {
+"address": "",
+"label": "Grand Plaza",
+"lat": 41.8921413,
+"lng": -87.6288347,
+"source": "chicago_property_map_kml"
+},
+"prop_49e56f8e6b0b3f5f92fa": {
+"address": "",
+"label": "Aberdeen Crossing",
+"lat": 41.8913573,
+"lng": -87.6550274,
+"source": "chicago_property_map_kml"
+},
+"prop_49f8b8e02296e92d52aa": {
+"address": "",
+"label": "Sentral Michigan Avenue",
+"lat": 41.8715829,
+"lng": -87.6247182,
+"source": "chicago_property_map_kml"
+},
+"prop_4a5a01e631ef742d3a7a": {
+"address": "",
+"label": "Luxe on Madison Apartments",
+"lat": 41.8819658,
+"lng": -87.6578811,
+"source": "chicago_property_map_kml"
+},
+"prop_4a86a3f82dce8865a69d": {
+"address": "29 S LaSalle St, Chicago, IL 60603, USA",
+"label": "Millennium on LaSalle, 29, South LaSalle Street, Financial District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60603, United States",
+"lat": 41.8810958,
+"lng": -87.6318664,
+"source": "chicago_property_map_kml"
+},
+"prop_4dc4e44576619234485b": {
+"address": "",
+"label": "Anderson Point*",
+"lat": 41.9853963,
+"lng": -87.6702108,
+"source": "chicago_property_map_kml"
+},
+"prop_4e72399c66a076615329": {
+"address": "",
+"label": "Echelon Chicago",
+"lat": 41.8890152,
+"lng": -87.6442347,
+"source": "chicago_property_map_kml"
+},
+"prop_4ea30ef46502d65ca643": {
+"address": "1000 S Clark St, Chicago, IL 60605, USA",
+"label": "1000 South Clark, 1000, South Clark Street, Dearborn Park, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.8695089,
+"lng": -87.631142,
+"source": "chicago_property_map_kml"
+},
+"prop_4f52144d62e9099c0259": {
+"address": "",
+"label": "Verdant Apartments",
+"lat": 41.8967894,
+"lng": -87.6567628,
+"source": "chicago_property_map_kml"
+},
+"prop_4fe39528e61636e90764": {
+"address": "160 N Elizabeth St, Chicago, IL 60607, USA",
+"label": "Fulbrix, 160, North Elizabeth Street, Restaurant Row, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8847427,
+"lng": -87.6591521,
+"source": "chicago_property_map_kml"
+},
+"prop_51947bf47bfab3e0d393": {
+"address": "",
+"label": "Solstice on the Park Apartments",
+"lat": 41.7935803,
+"lng": -87.5859428,
+"source": "chicago_property_map_kml"
+},
+"prop_52072dc0ea1c43e3bbf4": {
+"address": "",
+"label": "ReNew Oak Park",
+"lat": 41.8890884,
+"lng": -87.7998712,
+"source": "chicago_property_map_kml"
+},
+"prop_5234ed359c071b5d2229": {
+"address": "",
+"label": "Seven 10 West Apartments",
+"lat": 41.8915476,
+"lng": -87.6464374,
+"source": "chicago_property_map_kml"
+},
+"prop_52c81e3918afe20fa34e": {
+"address": "",
+"label": "3Eleven Luxury Apartments",
+"lat": 41.8905418,
+"lng": -87.6358219,
+"source": "chicago_property_map_kml"
+},
+"prop_52dfc42b3925332944d7": {
+"address": "",
+"label": "The Heron*",
+"lat": 41.981425,
+"lng": -87.655342,
+"source": "chicago_property_map_kml"
+},
+"prop_5302cba6bd0be806de3f": {
+"address": "",
+"label": "Catalyst",
+"lat": 41.8836383,
+"lng": -87.6438837,
+"source": "chicago_property_map_kml"
+},
+"prop_53f529065bcaa30ce77e": {
+"address": "",
+"label": "1350-1360 Lake Shore Drive",
+"lat": 41.9072024,
+"lng": -87.6263838,
+"source": "chicago_property_map_kml"
+},
+"prop_546c968b40af0230870c": {
+"address": "",
+"label": "Platform 4611 Apartments",
+"lat": 41.965781,
+"lng": -87.657359,
+"source": "chicago_property_map_kml"
+},
+"prop_55abf688029efaf944f2": {
+"address": "",
+"label": "Left Bank",
+"lat": 41.887159,
+"lng": -87.6403092,
+"source": "chicago_property_map_kml"
+},
+"prop_561578113705489d7d2b": {
+"address": "",
+"label": "The Grand Logan Lodge*",
+"lat": 41.915288,
+"lng": -87.7013214,
+"source": "chicago_property_map_kml"
+},
+"prop_5653839d5e3dc4039300": {
+"address": "",
+"label": "The Shelby",
+"lat": 41.8507617,
+"lng": -87.6242326,
+"source": "chicago_property_map_kml"
+},
+"prop_57ed86c099ed4f03ef65": {
+"address": "",
+"label": "Aston Chicago Apartments",
+"lat": 41.8911616,
+"lng": -87.622263,
+"source": "chicago_property_map_kml"
+},
+"prop_582a459baa2ea4895604": {
+"address": "",
+"label": "Lakeview 3200",
+"lat": 41.940303,
+"lng": -87.6511673,
+"source": "chicago_property_map_kml"
+},
+"prop_5830fdb08708a38a9dde": {
+"address": "",
+"label": "Post Chicago Apartments",
+"lat": 41.9081818,
+"lng": -87.6502213,
+"source": "chicago_property_map_kml"
+},
+"prop_58a91045e931d024ce00": {
+"address": "",
+"label": "61 Banks Street",
+"lat": 41.9065132,
+"lng": -87.6262922,
+"source": "chicago_property_map_kml"
+},
+"prop_5a337a9648dbbabddb7d": {
+"address": "",
+"label": "Buena Shores",
+"lat": 41.9583067,
+"lng": -87.6513108,
+"source": "chicago_property_map_kml"
+},
+"prop_5b61ca30b939f975f562": {
+"address": "",
+"label": "International Village Schaumburg",
+"lat": 42.070974,
+"lng": -88.047434,
+"source": "chicago_property_map_kml"
+},
+"prop_5d1020b471c00adca495": {
+"address": "",
+"label": "The Windale*",
+"lat": 41.9914596,
+"lng": -87.657839,
+"source": "chicago_property_map_kml"
+},
+"prop_5d50cfca30dc62555b41": {
+"address": "",
+"label": "River West Lofts",
+"lat": 41.8948595,
+"lng": -87.6510163,
+"source": "chicago_property_map_kml"
+},
+"prop_5e1c575de3ba1183a7b5": {
+"address": "",
+"label": "The Bernardin Apartments",
+"lat": 41.8963865,
+"lng": -87.6266907,
+"source": "chicago_property_map_kml"
+},
+"prop_5eb3e734bbfaf1dccd99": {
+"address": "",
+"label": "District 1860 Apartments",
+"lat": 42.0122132,
+"lng": -87.7408026,
+"source": "chicago_property_map_kml"
+},
+"prop_5f312cbd77bb67403a78": {
+"address": "",
+"label": "One Chicago",
+"lat": 41.8961644,
+"lng": -87.6288399,
+"source": "chicago_property_map_kml"
+},
+"prop_5fd29d5baa262c6aae7c": {
+"address": "",
+"label": "Two East Oak",
+"lat": 41.9009321,
+"lng": -87.6280857,
+"source": "chicago_property_map_kml"
+},
+"prop_6006bcfeaf134e8ffe45": {
+"address": "",
+"label": "Village in the Park Apartments",
+"lat": 42.0535072,
+"lng": -88.0877928,
+"source": "chicago_property_map_kml"
+},
+"prop_60500aecc529d7ff3cd8": {
+"address": "71 W Hubbard St, Chicago, IL 60654, USA",
+"label": "71, West Hubbard Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8899466,
+"lng": -87.6304435
+},
+"prop_6076c3e553a0211722f8": {
+"address": "635 N Dearborn St, Chicago, IL 60654, USA",
+"label": "The Caravel, 635, North Dearborn Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.893453,
+"lng": -87.6292999
+},
+"prop_607d759a689dda099365": {
+"address": "",
+"label": "Marquee at Block 37",
+"lat": 41.8843574,
+"lng": -87.6287544,
+"source": "chicago_property_map_kml"
+},
+"prop_612afb6872cdb2a960ad": {
+"address": "",
+"label": "River City Apartments",
+"lat": 41.871391,
+"lng": -87.634199,
+"source": "chicago_property_map_kml"
+},
+"prop_635b9c1fb0befce3b84a": {
+"address": "111 W Illinois St, Chicago, IL 60654, USA",
+"label": "111, West Illinois Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8905314,
+"lng": -87.6316751
+},
+"prop_63b9a66e678f6ce85c0b": {
+"address": "71 W Hubbard St, Chicago, IL 60654, USA",
+"label": "71, West Hubbard Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8901671,
+"lng": -87.6316259,
+"source": "chicago_property_map_kml"
+},
+"prop_6521d889c6fc0e47d2f1": {
+"address": "",
+"label": "The Residences at NEWCITY",
+"lat": 41.908052,
+"lng": -87.6478474,
+"source": "chicago_property_map_kml"
+},
+"prop_66000e35bb6ca71bb5dd": {
+"address": "",
+"label": "1241 N Milwaukee Apartments",
+"lat": 41.9046161,
+"lng": -87.6677391,
+"source": "chicago_property_map_kml"
+},
+"prop_66ad61d3c21ac4c58230": {
+"address": "",
+"label": "The Gallery on Wells",
+"lat": 41.8935502,
+"lng": -87.6339336,
+"source": "chicago_property_map_kml"
+},
+"prop_670793041ef0f704644b": {
+"address": "",
+"label": "Optima Signature",
+"lat": 41.8912707,
+"lng": -87.6214391,
+"source": "chicago_property_map_kml"
+},
+"prop_6869bd68f55e395c92ff": {
+"address": "",
+"label": "Portrait Uptown",
+"lat": 41.9637344,
+"lng": -87.6542852,
+"source": "chicago_property_map_kml"
+},
+"prop_6878d4ee315f3e9fb1f8": {
+"address": "",
+"label": "The Dylan",
+"lat": 41.8849744,
+"lng": -87.6523958,
+"source": "chicago_property_map_kml"
+},
+"prop_690218cf2e7e7302037d": {
+"address": "",
+"label": "The Montrose Apartments",
+"lat": 41.9613122,
+"lng": -87.6525562,
+"source": "chicago_property_map_kml"
+},
+"prop_69aef6a66a638b3a88f7": {
+"address": "",
+"label": "JeffJack Apartments",
+"lat": 41.8778857,
+"lng": -87.6427977,
+"source": "chicago_property_map_kml"
+},
+"prop_69d5dfc9c22ffc7e6fd8": {
+"address": "",
+"label": "Oakdale Terrace",
+"lat": 41.9353355,
+"lng": -87.6429049,
+"source": "chicago_property_map_kml"
+},
+"prop_69fbcd648f48f86f451a": {
+"address": "355 N Halsted St, Chicago, IL 60661, USA",
+"label": "355, North Halsted Street, Fulton River District, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.8886472,
+"lng": -87.6467596,
+"source": "chicago_property_map_kml"
+},
+"prop_6a0161854299211ad02e": {
+"address": "",
+"label": "SoNo East Apartments*",
+"lat": 41.9089419,
+"lng": -87.6500263,
+"source": "chicago_property_map_kml"
+},
+"prop_6bd272738ddaa63ed1c0": {
+"address": "1407 S Michigan Ave, Chicago, IL 60605, USA",
+"label": "1407, South Michigan Avenue, Central Station, South Loop, Near South Side, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.8635396,
+"lng": -87.6238287,
+"source": "chicago_property_map_kml"
+},
+"prop_6c372602caa3da815169": {
+"address": "",
+"label": "Arrive Michigan Avenue",
+"lat": 41.8650171,
+"lng": -87.624529,
+"source": "chicago_property_map_kml"
+},
+"prop_6cd306d1cce4fc5c28c0": {
+"address": "555 W Kinzie St, Chicago, IL 60654, USA",
+"label": "Alta at K Station, 555, West Kinzie Street, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.8889132,
+"lng": -87.6418711,
+"source": "chicago_property_map_kml"
+},
+"prop_6d5b0c43df4f1a73319c": {
+"address": "",
+"label": "Carriage House Lofts",
+"lat": 41.8605195,
+"lng": -87.6267691,
+"source": "chicago_property_map_kml"
+},
+"prop_6df419c0bc51fff4bb19": {
+"address": "",
+"label": "One East Delaware*",
+"lat": 41.8989377,
+"lng": -87.6278805,
+"source": "chicago_property_map_kml"
+},
+"prop_6e72c6225687e3541c2c": {
+"address": "",
+"label": "Renew Waterside",
+"lat": 41.8928645,
+"lng": -87.6165167,
+"source": "chicago_property_map_kml"
+},
+"prop_6efd6f24353c674ca7b7": {
+"address": "",
+"label": "Coast at Lakeshore East",
+"lat": 41.8874384,
+"lng": -87.6185575,
+"source": "chicago_property_map_kml"
+},
+"prop_6f702833b6d12c7cae86": {
+"address": "",
+"label": "Roosevelt Collection Lofts",
+"lat": 41.8682329,
+"lng": -87.6320553,
+"source": "chicago_property_map_kml"
+},
+"prop_6faeb109cd4e1ff5d420": {
+"address": "201 N Garland Ct, Chicago, IL 60601, USA",
+"label": "201, North Garland Court, Theatre District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60601, United States",
+"lat": 41.885865,
+"lng": -87.625151
+},
+"prop_70b6b289a365989e4bb7": {
+"address": "222 W Erie St, Chicago, IL 60654, USA",
+"label": "Flair Tower, 222, West Erie Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8942195,
+"lng": -87.6352123,
+"source": "chicago_property_map_kml"
+},
+"prop_710f691e759db9726b66": {
+"address": "5200 S Blackstone Ave, Chicago, IL 60615, USA",
+"label": "The Blackwood, 5200, South Blackstone Avenue, Indian Village, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60615, United States",
+"lat": 41.800768,
+"lng": -87.5908812
+},
+"prop_7129a8a93361841a2e3f": {
+"address": "",
+"label": "Edge on Broadway",
+"lat": 41.9937216,
+"lng": -87.6600059,
+"source": "chicago_property_map_kml"
+},
+"prop_718f85c55dfef676fa2d": {
+"address": "",
+"label": "The Sinclair",
+"lat": 41.9040887,
+"lng": -87.6324771,
+"source": "chicago_property_map_kml"
+},
+"prop_71c3fceaee13f0a40df7": {
+"address": "",
+"label": "Chestnut Tower Apartments",
+"lat": 41.8978313,
+"lng": -87.6324094,
+"source": "chicago_property_map_kml"
+},
+"prop_72578ed01f3c49fde5fa": {
+"address": "939 W Washington Blvd, Chicago, IL 60607, USA",
+"label": "West Loop Market, 939, West Washington Boulevard, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8829436,
+"lng": -87.6518208,
+"source": "chicago_property_map_kml"
+},
+"prop_729fdfbc83d066fa2e4e": {
+"address": "",
+"label": "The Otis",
+"lat": 41.8613389,
+"lng": -87.6633103,
+"source": "chicago_property_map_kml"
+},
+"prop_733faaec2d740abd7d64": {
+"address": "730 W Couch Pl, Chicago, IL 60661, USA",
+"label": "The Parker, 730, West Couch Place, Fulton River District, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.8854646,
+"lng": -87.6481843,
+"source": "chicago_property_map_kml"
+},
+"prop_73bf6fe602ee999ac6ec": {
+"address": "",
+"label": "Wilson Court",
+"lat": 41.9648959,
+"lng": -87.6763454,
+"source": "chicago_property_map_kml"
+},
+"prop_73f2db4b113f7e53cfbc": {
+"address": "",
+"label": "The Park Evanston",
+"lat": 42.0471613,
+"lng": -87.679489,
+"source": "chicago_property_map_kml"
+},
+"prop_742412784279f75557a3": {
+"address": "",
+"label": "SCIO at the Medical District",
+"lat": 41.8705085,
+"lng": -87.665767,
+"source": "chicago_property_map_kml"
+},
+"prop_74b5a37341b4f22072ce": {
+"address": "",
+"label": "Evo Union Park Apartments",
+"lat": 41.8849841,
+"lng": -87.6640729,
+"source": "chicago_property_map_kml"
+},
+"prop_7575e6fcc897cb334ea2": {
+"address": "555 W Madison St, Chicago, IL 60661, USA",
+"label": "555, West Madison Street, West Loop Gate, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.8816334,
+"lng": -87.641616
+},
+"prop_7580b890ba5cfb58da30": {
+"address": "",
+"label": "Maple and Main Apartments",
+"lat": 41.7914794,
+"lng": -88.00996,
+"source": "chicago_property_map_kml"
+},
+"prop_760d147d4a9e15f2b72a": {
+"address": "",
+"label": "Arthur on Aberdeen",
+"lat": 41.8859741,
+"lng": -87.6548361,
+"source": "chicago_property_map_kml"
+},
+"prop_784bea7b374d999b437b": {
+"address": "",
+"label": "Wave Lakeview Apartments",
+"lat": 41.9404231,
+"lng": -87.6403946,
+"source": "chicago_property_map_kml"
+},
+"prop_793366e209ead0cbfe87": {
+"address": "",
+"label": "Albion Evanston",
+"lat": 42.0448734,
+"lng": -87.6823659,
+"source": "chicago_property_map_kml"
+},
+"prop_79e1bb1fa7deb9ad0bd5": {
+"address": "",
+"label": "Ovaltine Court",
+"lat": 41.886855,
+"lng": -87.9677218,
+"source": "chicago_property_map_kml"
+},
+"prop_7a016d842c1167174ef4": {
+"address": "",
+"label": "Cadence Apartments",
+"lat": 41.8719299,
+"lng": -87.6777497,
+"source": "chicago_property_map_kml"
+},
+"prop_7a2abe599a476d2d7502": {
+"address": "",
+"label": "Versailles on the Lakes Oakbrook",
+"lat": 41.8497602,
+"lng": -87.9760657,
+"source": "chicago_property_map_kml"
+},
+"prop_7a65979bc1527397b542": {
+"address": "",
+"label": "Berteau Manor Apartments",
+"lat": 41.9581875,
+"lng": -87.6695199,
+"source": "chicago_property_map_kml"
+},
+"prop_7ae3a02f461eedbfa1ed": {
+"address": "",
+"label": "One Superior Place Apartments*",
+"lat": 41.8954527,
+"lng": -87.6289296,
+"source": "chicago_property_map_kml"
+},
+"prop_7af824ab8107bb813756": {
+"address": "",
+"label": "The Residences of Orland Park Crossing*",
+"lat": 41.6358731,
+"lng": -87.8516087,
+"source": "chicago_property_map_kml"
+},
+"prop_7c78203c716aa1db60d0": {
+"address": "",
+"label": "180 North Jefferson",
+"lat": 41.8854531,
+"lng": -87.6429835,
+"source": "chicago_property_map_kml"
+},
+"prop_7ccde3646d8a81f7c0e9": {
+"address": "",
+"label": "Hugo Apartments River North",
+"lat": 41.8958264,
+"lng": -87.6397328,
+"source": "chicago_property_map_kml"
+},
+"prop_7e35e0e772f5be5a22ca": {
+"address": "",
+"label": "K Square Apartments",
+"lat": 41.9143062,
+"lng": -87.6345429,
+"source": "chicago_property_map_kml"
+},
+"prop_7fc48960ec2c125c7a16": {
+"address": "55 W Chestnut St, Chicago, IL 60610, USA",
+"label": "John Fewkes Tower, 55, West Chestnut Street, Magnificent Mile, Gold Coast, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60610, United States",
+"lat": 41.8977443,
+"lng": -87.6301309
+},
+"prop_7fd8caafd0b1b7280b65": {
+"address": "",
+"label": "Hamilton Place Apartments",
+"lat": 42.0058506,
+"lng": -87.6841787,
+"source": "chicago_property_map_kml"
+},
+"prop_800f806771d52ac8a1fd": {
+"address": "",
+"label": "Porter",
+"lat": 41.8851999,
+"lng": -87.802757,
+"source": "chicago_property_map_kml"
+},
+"prop_813b877bd141c54f3bee": {
+"address": "",
+"label": "Algonquin Apartments",
+"lat": 41.8027,
+"lng": -87.5863072,
+"source": "chicago_property_map_kml"
+},
+"prop_8285e1d828740ec0fb56": {
+"address": "",
+"label": "One Arlington Apartments",
+"lat": 42.0900571,
+"lng": -88.0244947,
+"source": "chicago_property_map_kml"
+},
+"prop_8318ffa6dc750d6d4768": {
+"address": "320 W Illinois St, Chicago, IL 60654, USA",
+"label": "320, West Illinois Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8909349,
+"lng": -87.6364378,
+"source": "chicago_property_map_kml"
+},
+"prop_8322d45217126b168bc7": {
+"address": "",
+"label": "The Mabel Exchange Apartments*",
+"lat": 41.9891945,
+"lng": -87.6695126,
+"source": "chicago_property_map_kml"
+},
+"prop_83ad81d158ce41a472a7": {
+"address": "",
+"label": "Avra West Loop",
+"lat": 41.8763814,
+"lng": -87.6553815,
+"source": "chicago_property_map_kml"
+},
+"prop_871215cef2240f70022e": {
+"address": "11 S Green St, Chicago, IL 60607, USA",
+"label": "Gateway West Loop, 11, South Green Street, Greektown, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8814859,
+"lng": -87.6481994
+},
+"prop_8730f0f86eb455577640": {
+"address": "",
+"label": "606 Blue",
+"lat": 41.9139187,
+"lng": -87.6823057,
+"source": "chicago_property_map_kml"
+},
+"prop_875dc37374a6ddab8784": {
+"address": "",
+"label": "Wolf Point West",
+"lat": 41.8877023,
+"lng": -87.6383448,
+"source": "chicago_property_map_kml"
+},
+"prop_876c9c80f5068f3b6f98": {
+"address": "",
+"label": "Sheridan Tower",
+"lat": 41.9852944,
+"lng": -87.6554083,
+"source": "chicago_property_map_kml"
+},
+"prop_87cce95d8dc867815e59": {
+"address": "5401 S Cornell Ave, Chicago, IL 60615, USA",
+"label": "Residence Hall - Catholic Theological Union, 5401, South Cornell Avenue, East Hyde Park, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60615, United States",
+"lat": 41.7979078,
+"lng": -87.5850219
+},
+"prop_87d968e185d6208ece9d": {
+"address": "",
+"label": "The Madison at Racine",
+"lat": 41.8818196,
+"lng": -87.6570283,
+"source": "chicago_property_map_kml"
+},
+"prop_89cd77c128d3530b498d": {
+"address": "",
+"label": "369 Grand",
+"lat": 41.8913209,
+"lng": -87.637334,
+"source": "chicago_property_map_kml"
+},
+"prop_8a735ca710b04e46909d": {
+"address": "",
+"label": "North+Vine",
+"lat": 41.9108804,
+"lng": -87.6450811,
+"source": "chicago_property_map_kml"
+},
+"prop_8c507db7c3d93c94e342": {
+"address": "",
+"label": "Atrio",
+"lat": 41.8746777,
+"lng": -87.6749587,
+"source": "chicago_property_map_kml"
+},
+"prop_8c5e00db7ef1e1af6bb8": {
+"address": "",
+"label": "The Majestic Luxury Apartments",
+"lat": 42.2464976,
+"lng": -87.9477402,
+"source": "chicago_property_map_kml"
+},
+"prop_8cd103ee6dec179edc61": {
+"address": "",
+"label": "Wolf Point East",
+"lat": 41.8877587,
+"lng": -87.6369054,
+"source": "chicago_property_map_kml"
+},
+"prop_8d133dc58bc1e7227556": {
+"address": "",
+"label": "One Bennett Park Apartments",
+"lat": 41.8915302,
+"lng": -87.6155923,
+"source": "chicago_property_map_kml"
+},
+"prop_8d9d669e4a349bcd19c8": {
+"address": "",
+"label": "Rockwell Manor Apartments",
+"lat": 41.9614147,
+"lng": -87.6939983,
+"source": "chicago_property_map_kml"
+},
+"prop_8e6dcf6099efa0847aba": {
+"address": "",
+"label": "Eight O Five",
+"lat": 41.8968245,
+"lng": -87.6325028,
+"source": "chicago_property_map_kml"
+},
+"prop_8eab8ca2936fec99e074": {
+"address": "920 N Wells St, Chicago, IL 60610, USA",
+"label": "920 North Wells Apartments, 920, North Wells Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60610, United States",
+"lat": 41.8996496,
+"lng": -87.6346442,
+"source": "chicago_property_map_kml"
+},
+"prop_8ec1b9119e97f4a4efa9": {
+"address": "",
+"label": "Metro 59",
+"lat": 41.7738164,
+"lng": -88.2084947,
+"source": "chicago_property_map_kml"
+},
+"prop_8edf5d5ba7f6b14f3b83": {
+"address": "855 W Madison St, Chicago, IL 60607, USA",
+"label": "Porte, 855, West Madison Street, Greektown, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8815422,
+"lng": -87.6492462,
+"source": "chicago_property_map_kml"
+},
+"prop_913d6214cf3c257b2888": {
+"address": "",
+"label": "The Leo",
+"lat": 41.8960303,
+"lng": -87.633811,
+"source": "chicago_property_map_kml"
+},
+"prop_918488d2ecd26821c149": {
+"address": "",
+"label": "Arrive LEX",
+"lat": 41.8531449,
+"lng": -87.6224997,
+"source": "chicago_property_map_kml"
+},
+"prop_918f2e507bde02d2c3e0": {
+"address": "",
+"label": "Barrington Lakes Apartments",
+"lat": 42.0625041,
+"lng": -88.1328753,
+"source": "chicago_property_map_kml"
+},
+"prop_9272f0fe786366483b27": {
+"address": "",
+"label": "The Rosie",
+"lat": 41.8618082,
+"lng": -87.6573147,
+"source": "chicago_property_map_kml"
+},
+"prop_92aae7bcf98119b5bb7b": {
+"address": "220 N Ada St, Chicago, IL 60607, USA",
+"label": "220, North Ada Street, Fulton Market District, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8862288,
+"lng": -87.6611429
+},
+"prop_92ab662e371492670ed4": {
+"address": "",
+"label": "Green Manor Apartments",
+"lat": 41.9628132,
+"lng": -87.6670113,
+"source": "chicago_property_map_kml"
+},
+"prop_9302cafbdd9c4a211721": {
+"address": "",
+"label": "Marq On Main",
+"lat": 41.798931,
+"lng": -88.0741389,
+"source": "chicago_property_map_kml"
+},
+"prop_93495128ccb9bab41318": {
+"address": "",
+"label": "The Ardus *",
+"lat": 41.8945959,
+"lng": -87.6330424,
+"source": "chicago_property_map_kml"
+},
+"prop_9386d342e88a2145e8b6": {
+"address": "",
+"label": "727 West Madison",
+"lat": 41.8815628,
+"lng": -87.6469443,
+"source": "chicago_property_map_kml"
+},
+"prop_948d4e22c84e218e961c": {
+"address": "740 N Aberdeen St, Chicago, IL 60642, USA",
+"label": "Westerly, 740, North Aberdeen Street, River West, West Town, Chicago, West Chicago Township, Cook County, Illinois, 60642, United States",
+"lat": 41.8952406,
+"lng": -87.6551696,
+"source": "chicago_property_map_kml"
+},
+"prop_95920023037ec5031e10": {
+"address": "",
+"label": "The Medallion",
+"lat": 41.9381554,
+"lng": -87.644191,
+"source": "chicago_property_map_kml"
+},
+"prop_96e6eec4f208cd280ee1": {
+"address": "",
+"label": "Library Lofts",
+"lat": 41.8739232,
+"lng": -87.6314001,
+"source": "chicago_property_map_kml"
+},
+"prop_973d91edb30ce6f542ab": {
+"address": "555 W Madison St, Chicago, IL 60661, USA",
+"label": "555, West Madison Street, West Loop Gate, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.88119,
+"lng": -87.6419131,
+"source": "chicago_property_map_kml"
+},
+"prop_975b40e46fdfb6976abe": {
+"address": "",
+"label": "The Clark Apartments",
+"lat": 41.9041674,
+"lng": -87.6309337,
+"source": "chicago_property_map_kml"
+},
+"prop_982e651d02af2e5353ad": {
+"address": "",
+"label": "868 N Wells Apartments",
+"lat": 41.898569,
+"lng": -87.634611,
+"source": "chicago_property_map_kml"
+},
+"prop_983b90786fe68a9cc377": {
+"address": "5242 S Hyde Park Blvd, Chicago, IL 60615, USA",
+"label": "East Park Towers, 5242, South Hyde Park Boulevard, East Hyde Park, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60615, United States",
+"lat": 41.7999075,
+"lng": -87.5845035,
+"source": "chicago_property_map_kml"
+},
+"prop_99308768d752397adeb1": {
+"address": "",
+"label": "Eleven33",
+"lat": 41.8864091,
+"lng": -87.8046879,
+"source": "chicago_property_map_kml"
+},
+"prop_99aa587bf7d32a06642f": {
+"address": "",
+"label": "The Archer",
+"lat": 41.9043156,
+"lng": -87.6327011,
+"source": "chicago_property_map_kml"
+},
+"prop_99c2f1b407b12e9ed726": {
+"address": "",
+"label": "Parq Fulton Apartments",
+"lat": 41.8845457,
+"lng": -87.6626597,
+"source": "chicago_property_map_kml"
+},
+"prop_9aa9086f654ba24e3fdb": {
+"address": "",
+"label": "Logan Apartments",
+"lat": 41.9270854,
+"lng": -87.7043755,
+"source": "chicago_property_map_kml"
+},
+"prop_9ac1a423913e6f73b038": {
+"address": "",
+"label": "425 Bloom Townhomes",
+"lat": 42.200203,
+"lng": -87.806993,
+"source": "chicago_property_map_kml"
+},
+"prop_9b7adac9a5c75d896b9e": {
+"address": "",
+"label": "Burnham Pointe",
+"lat": 41.8724966,
+"lng": -87.6309198,
+"source": "chicago_property_map_kml"
+},
+"prop_9bb03c814346ef791a9d": {
+"address": "",
+"label": "1225 Old Town Apartments",
+"lat": 41.9047108,
+"lng": -87.6343403,
+"source": "chicago_property_map_kml"
+},
+"prop_9c0d3d449de7fed49834": {
+"address": "423 E Ohio St, Chicago, IL 60611, USA",
+"label": "Moment, 423, East Ohio Street, Streeterville, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60611, United States",
+"lat": 41.8925469,
+"lng": -87.6166582,
+"source": "chicago_property_map_kml"
+},
+"prop_9c72d894bb7a8ad0ee02": {
+"address": "",
+"label": "Low-Line Commons*",
+"lat": 41.944016,
+"lng": -87.66836,
+"source": "chicago_property_map_kml"
+},
+"prop_9c8a3288792f27ebeeb8": {
+"address": "",
+"label": "Four50 Residences**",
+"lat": 41.9404106,
+"lng": -87.6414984,
+"source": "chicago_property_map_kml"
+},
+"prop_9deff45e3a8e35b68c92": {
+"address": "",
+"label": "The Brixen",
+"lat": 41.9320768,
+"lng": -87.791399,
+"source": "chicago_property_map_kml"
+},
+"prop_9e9e8d132d171c3e82ca": {
+"address": "",
+"label": "Hubbard Place",
+"lat": 41.8903888,
+"lng": -87.6385043,
+"source": "chicago_property_map_kml"
+},
+"prop_9ebeec994c8978c0adb6": {
+"address": "",
+"label": "E2 Apartments",
+"lat": 42.051815,
+"lng": -87.6850483,
+"source": "chicago_property_map_kml"
+},
+"prop_9f69886c750d6527cf66": {
+"address": "",
+"label": "Welkin Apartments",
+"lat": 42.0412436,
+"lng": -87.8888399,
+"source": "chicago_property_map_kml"
+},
+"prop_9fe9114bd21aa3817632": {
+"address": "221 W Harrison St, Chicago, IL 60607, USA",
+"label": "221, West Harrison Street, Printer's Row, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8743927,
+"lng": -87.6340218
+},
+"prop_a068dc2ff4e24a1af456": {
+"address": "",
+"label": "Walton Residence*",
+"lat": 41.9002035,
+"lng": -87.6256372,
+"source": "chicago_property_map_kml"
+},
+"prop_a0be7a1930a3b5e18b24": {
+"address": "",
+"label": "The Nelson Apartments",
+"lat": 41.8638801,
+"lng": -87.6455495,
+"source": "chicago_property_map_kml"
+},
+"prop_a1109c87a14cf4ad4efd": {
+"address": "",
+"label": "AMLI Evanston",
+"lat": 42.0314793,
+"lng": -87.6785383,
+"source": "chicago_property_map_kml"
+},
+"prop_a1a19fd45accf394aeca": {
+"address": "",
+"label": "The Wrightwood",
+"lat": 41.9306236,
+"lng": -87.64203,
+"source": "chicago_property_map_kml"
+},
+"prop_a1e7f5884435788d4dda": {
+"address": "",
+"label": "L Logan Square Apartments",
+"lat": 41.9213004,
+"lng": -87.6941566,
+"source": "chicago_property_map_kml"
+},
+"prop_a248b59a06be1483a334": {
+"address": "165 W Superior St, Chicago, IL 60654, USA",
+"label": "165, West Superior Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.895527,
+"lng": -87.632932
+},
+"prop_a2ae994ff53d9958d0e7": {
+"address": "",
+"label": "Wrigleyville Lofts",
+"lat": 41.9534842,
+"lng": -87.6539112,
+"source": "chicago_property_map_kml"
+},
+"prop_a30609ed9367bdc4c2bd": {
+"address": "",
+"label": "The Patricians Apartments",
+"lat": 41.9251641,
+"lng": -87.6395119,
+"source": "chicago_property_map_kml"
+},
+"prop_a40c6e805219633fffd1": {
+"address": "",
+"label": "The Edge @ Sheridan",
+"lat": 41.9894945,
+"lng": -87.6557771,
+"source": "chicago_property_map_kml"
+},
+"prop_a506b96284d3c5d5e917": {
+"address": "",
+"label": "Flora",
+"lat": 41.8879989,
+"lng": -87.6554136,
+"source": "chicago_property_map_kml"
+},
+"prop_a51c867092d7575954da": {
+"address": "",
+"label": "Parkline Chicago Apartments",
+"lat": 41.8846251,
+"lng": -87.6259044,
+"source": "chicago_property_map_kml"
+},
+"prop_a75aab53e9e7bb042712": {
+"address": "166 N Aberdeen St, Chicago, IL 60607, USA",
+"label": "One Six Six, 166, North Aberdeen Street, Fulton Market District, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8849969,
+"lng": -87.6548019,
+"source": "chicago_property_map_kml"
+},
+"prop_a774a04f2eb1bb8e180c": {
+"address": "",
+"label": "Windscape of Naperville Apartments*",
+"lat": 41.7844765,
+"lng": -88.1608455,
+"source": "chicago_property_map_kml"
+},
+"prop_a810711b67f13188d0ea": {
+"address": "",
+"label": "Van der Rohe Apartments",
+"lat": 41.9353195,
+"lng": -87.6392302,
+"source": "chicago_property_map_kml"
+},
+"prop_a895a259adc7b57424bd": {
+"address": "",
+"label": "EnV Chicago",
+"lat": 41.8887714,
+"lng": -87.6336385,
+"source": "chicago_property_map_kml"
+},
+"prop_a929543c9da5b92afd83": {
+"address": "",
+"label": "Arrive South Loop",
+"lat": 41.8557201,
+"lng": -87.6251463,
+"source": "chicago_property_map_kml"
+},
+"prop_ab1785ff74bf423268ac": {
+"address": "",
+"label": "1611 West Division",
+"lat": 41.9031916,
+"lng": -87.6679805,
+"source": "chicago_property_map_kml"
+},
+"prop_abf9359515c1d4d6c94e": {
+"address": "",
+"label": "The Oaks of Vernon Hills",
+"lat": 42.2106537,
+"lng": -87.9470743,
+"source": "chicago_property_map_kml"
+},
+"prop_ac132ee362655a123ea4": {
+"address": "",
+"label": "Trio Apartments",
+"lat": 41.8876872,
+"lng": -87.6458963,
+"source": "chicago_property_map_kml"
+},
+"prop_acdc78df192974ae2ee8": {
+"address": "",
+"label": "The Monarch",
+"lat": 42.0549713,
+"lng": -87.8707795,
+"source": "chicago_property_map_kml"
+},
+"prop_ad4fb70e5ff8066ce5fb": {
+"address": "",
+"label": "AMLI Lofts",
+"lat": 41.8712889,
+"lng": -87.6312233,
+"source": "chicago_property_map_kml"
+},
+"prop_ae8cd5ca61cb93afdfab": {
+"address": "",
+"label": "Kenmore Place",
+"lat": 41.9930358,
+"lng": -87.6565414,
+"source": "chicago_property_map_kml"
+},
+"prop_af36f6b3e2b839935eee": {
+"address": "",
+"label": "Trailhead Apartments*",
+"lat": 41.9133846,
+"lng": -87.6876984,
+"source": "chicago_property_map_kml"
+},
+"prop_b0c4d0b83ad5424defb7": {
+"address": "",
+"label": "Coeval Apartments",
+"lat": 41.8639621,
+"lng": -87.625354,
+"source": "chicago_property_map_kml"
+},
+"prop_b153b45fb075d7be755a": {
+"address": "",
+"label": "Park View Apartments*",
+"lat": 41.9175532,
+"lng": -87.6357424,
+"source": "chicago_property_map_kml"
+},
+"prop_b1869580190ff61ccfc3": {
+"address": "",
+"label": "Astor House",
+"lat": 41.906997,
+"lng": -87.6277235,
+"source": "chicago_property_map_kml"
+},
+"prop_b18c7a97f513b5fc504b": {
+"address": "",
+"label": "The Audley",
+"lat": 41.9316956,
+"lng": -87.6425617,
+"source": "chicago_property_map_kml"
+},
+"prop_b2b7597a388a2dea0f3e": {
+"address": "",
+"label": "Monroe Aberdeen Place",
+"lat": 41.8808356,
+"lng": -87.654025,
+"source": "chicago_property_map_kml"
+},
+"prop_b37c06c2e829bd68dd2e": {
+"address": "",
+"label": "21 E. Chestnut",
+"lat": 41.898133,
+"lng": -87.62718,
+"source": "chicago_property_map_kml"
+},
+"prop_b454488d8887f8102c5c": {
+"address": "",
+"label": "Sheridan Shores Apartments",
+"lat": 41.9532847,
+"lng": -87.6463568,
+"source": "chicago_property_map_kml"
+},
+"prop_b5c1ff60e2dab65841b3": {
+"address": "",
+"label": "3301 N Sheffield",
+"lat": 41.9419112,
+"lng": -87.65382,
+"source": "chicago_property_map_kml"
+},
+"prop_b66c2e31cb9dc6482c54": {
+"address": "",
+"label": "Twin Lake Towers",
+"lat": 41.779195,
+"lng": -87.9816861,
+"source": "chicago_property_map_kml"
+},
+"prop_b6d2cbc113eb88c6d4eb": {
+"address": "100 W Chestnut St, Chicago, IL 60610, USA",
+"label": "100, West Chestnut Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60610, United States",
+"lat": 41.898051,
+"lng": -87.631446
+},
+"prop_b6e104964b1c0a6d58d6": {
+"address": "",
+"label": "Atrium at Old Town Park",
+"lat": 41.9035706,
+"lng": -87.6364053,
+"source": "chicago_property_map_kml"
+},
+"prop_b72948f82cd45188ee8b": {
+"address": "",
+"label": "Oak Park Place Apartments",
+"lat": 41.8899183,
+"lng": -87.8043528,
+"source": "chicago_property_map_kml"
+},
+"prop_b75514bddfca9f87de3f": {
+"address": "",
+"label": "Del Prado",
+"lat": 41.7994205,
+"lng": -87.583499,
+"source": "chicago_property_map_kml"
+},
+"prop_b788a9e9895caf363af4": {
+"address": "445 E Ohio St, Chicago, IL 60611, USA",
+"label": "Lake Shore Plaza, 445, East Ohio Street, Streeterville, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60611, United States",
+"lat": 41.892501,
+"lng": -87.616281,
+"source": "chicago_property_map_kml"
+},
+"prop_b7e6d25ed9062438c94a": {
+"address": "",
+"label": "The Saint Grand",
+"lat": 41.8920494,
+"lng": -87.6224609,
+"source": "chicago_property_map_kml"
+},
+"prop_b8c540487c93dca425d5": {
+"address": "",
+"label": "The Ainslie",
+"lat": 41.972168,
+"lng": -87.668211,
+"source": "chicago_property_map_kml"
+},
+"prop_b8cd1525e74756357b6a": {
+"address": "",
+"label": "The Grand Central Apartments",
+"lat": 41.8740944,
+"lng": -87.6344084,
+"source": "chicago_property_map_kml"
+},
+"prop_b99f5a7cffeb5aeb8f35": {
+"address": "",
+"label": "The Scott Residences",
+"lat": 41.9048402,
+"lng": -87.6351127,
+"source": "chicago_property_map_kml"
+},
+"prop_bc9b7cbbb00eb34302b9": {
+"address": "",
+"label": "Panorama Apartments",
+"lat": 41.9421315,
+"lng": -87.6527484,
+"source": "chicago_property_map_kml"
+},
+"prop_bcb446b35f17a0251e13": {
+"address": "",
+"label": "Fullerton Lofts Apartments",
+"lat": 41.9249075,
+"lng": -87.6662191,
+"source": "chicago_property_map_kml"
+},
+"prop_bfeb08f0ea9c1d1c4c55": {
+"address": "",
+"label": "465 North Park",
+"lat": 41.890696,
+"lng": -87.619136,
+"source": "chicago_property_map_kml"
+},
+"prop_c04e937dd19c69f83b5b": {
+"address": "",
+"label": "The Uptown Regency",
+"lat": 41.974763,
+"lng": -87.655376,
+"source": "chicago_property_map_kml"
+},
+"prop_c2fe9b091c00214b4a94": {
+"address": "",
+"label": "Sheridan Plaza",
+"lat": 41.9657265,
+"lng": -87.6545988,
+"source": "chicago_property_map_kml"
+},
+"prop_c3e3406ab8287db4de71": {
+"address": "188 W Randolph St, Chicago, IL 60601, USA",
+"label": "Randolph Tower, 188, West Randolph Street, Theatre District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60606, United States",
+"lat": 41.8848766,
+"lng": -87.6333689,
+"source": "chicago_property_map_kml"
+},
+"prop_c50ff3a8682e55e648a8": {
+"address": "",
+"label": "The Elle",
+"lat": 41.8718492,
+"lng": -87.6327652,
+"source": "chicago_property_map_kml"
+},
+"prop_c53cd7963c105cb0564f": {
+"address": "",
+"label": "AMLI Deerfield",
+"lat": 42.152107,
+"lng": -87.8662055,
+"source": "chicago_property_map_kml"
+},
+"prop_c627976b1a8eb4612a20": {
+"address": "",
+"label": "The Reserve",
+"lat": 42.053489,
+"lng": -87.687691,
+"source": "chicago_property_map_kml"
+},
+"prop_c6986c59c38763cf0be6": {
+"address": "",
+"label": "Gild*",
+"lat": 41.9043496,
+"lng": -87.6290804,
+"source": "chicago_property_map_kml"
+},
+"prop_c7c4fd63179912745ffd": {
+"address": "",
+"label": "The Ludlow Apartments*",
+"lat": 41.9186473,
+"lng": -87.6604756,
+"source": "chicago_property_map_kml"
+},
+"prop_c8a67c14965b89f9a546": {
+"address": "79 W Monroe St, Chicago, IL 60603, USA",
+"label": "Bell Savings Building, 79, West Monroe Street, Financial District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60603, United States",
+"lat": 41.8803113,
+"lng": -87.6305298
+},
+"prop_ca07742c32e3f9682741": {
+"address": "2101 S Michigan Ave, Chicago, IL 60616, USA",
+"label": "2101, South Michigan Avenue, Motor Row, Near South Side, Chicago, South Chicago Township, Cook County, Illinois, 60616, United States",
+"lat": 41.8540842,
+"lng": -87.6235969,
+"source": "chicago_property_map_kml"
+},
+"prop_caa6899dc405d193b471": {
+"address": "",
+"label": "Metro 19 Apartments",
+"lat": 41.9834331,
+"lng": -88.0689498,
+"source": "chicago_property_map_kml"
+},
+"prop_cad41d3e8aa9171df7a1": {
+"address": "365 N Halsted St, Chicago, IL 60661, USA",
+"label": "365, North Halsted Street, Fulton River District, West Loop, West Town, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.8888953,
+"lng": -87.64653,
+"source": "chicago_property_map_kml"
+},
+"prop_cb459f0614cf95dbbc8c": {
+"address": "",
+"label": "Woodland Park by the Lake",
+"lat": 41.8322211,
+"lng": -87.6108548,
+"source": "chicago_property_map_kml"
+},
+"prop_cb51fc84554d2b65f5cb": {
+"address": "",
+"label": "Arthurs of Old Town",
+"lat": 41.9039261,
+"lng": -87.6362689,
+"source": "chicago_property_map_kml"
+},
+"prop_cb62322878b8457669e0": {
+"address": "",
+"label": "Elm Street Plaza",
+"lat": 41.902973,
+"lng": -87.6302335,
+"source": "chicago_property_map_kml"
+},
+"prop_cb7630ffa2028baad19e": {
+"address": "",
+"label": "Aqua at Lakeshore East Apartments",
+"lat": 41.8864808,
+"lng": -87.6197882,
+"source": "chicago_property_map_kml"
+},
+"prop_ccbc8552ac9fefd16ebf": {
+"address": "",
+"label": "Imprint",
+"lat": 41.8732583,
+"lng": -87.6303793,
+"source": "chicago_property_map_kml"
+},
+"prop_cd1261099d7015869d06": {
+"address": "",
+"label": "EMME Chicago Apartments",
+"lat": 41.8850484,
+"lng": -87.6439393,
+"source": "chicago_property_map_kml"
+},
+"prop_cd5bc64a759a9e64c390": {
+"address": "",
+"label": "220 WIL",
+"lat": 41.89102,
+"lng": -87.6349562,
+"source": "chicago_property_map_kml"
+},
+"prop_cdb8c875bd6ccfaf8baa": {
+"address": "343 S Dearborn St, Chicago, IL 60604, USA",
+"label": "Fisher Building, 343, South Dearborn Street, Printer's Row, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60604, United States",
+"lat": 41.8771686,
+"lng": -87.6289978,
+"source": "chicago_property_map_kml"
+},
+"prop_ce1d1b371f5580155b9c": {
+"address": "730 N Milwaukee Ave, Chicago, IL 60642, USA",
+"label": "Avenir, 730, North Milwaukee Avenue, River West, West Town, Chicago, West Chicago Township, Cook County, Illinois, 60642, United States",
+"lat": 41.8950052,
+"lng": -87.653728,
+"source": "chicago_property_map_kml"
+},
+"prop_ce48e1d795f0842ce332": {
+"address": "1101 W Van Buren St, Chicago, IL 60607, USA",
+"label": "Coppia, 1101, West Van Buren Street, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8764499,
+"lng": -87.6545086,
+"source": "chicago_property_map_kml"
+},
+"prop_cf451e3f22a936554de7": {
+"address": "",
+"label": "Lofts at River East",
+"lat": 41.8909878,
+"lng": -87.6158019,
+"source": "chicago_property_map_kml"
+},
+"prop_d118e6cb1a656de97c8e": {
+"address": "",
+"label": "Cityfront Place",
+"lat": 41.8891898,
+"lng": -87.6181011,
+"source": "chicago_property_map_kml"
+},
+"prop_d1e6e8765a9af745ecd1": {
+"address": "",
+"label": "North Harbor Tower",
+"lat": 41.885641,
+"lng": -87.6153159,
+"source": "chicago_property_map_kml"
+},
+"prop_d20a38afb866d80959ed": {
+"address": "63 E Lake St, Chicago, IL 60601, USA",
+"label": "63, East Lake Street, Theatre District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60601, United States",
+"lat": 41.885581,
+"lng": -87.6257005,
+"source": "chicago_property_map_kml"
+},
+"prop_d25e4f85f2e0836d2926": {
+"address": "",
+"label": "Cascade Lakeshore East Apartments",
+"lat": 41.8869176,
+"lng": -87.6153665,
+"source": "chicago_property_map_kml"
+},
+"prop_d3bcc38118514c16b8be": {
+"address": "",
+"label": "Buena Terrace",
+"lat": 41.959805,
+"lng": -87.6550643,
+"source": "chicago_property_map_kml"
+},
+"prop_d40e3b9159f1b13e6fc7": {
+"address": "750 N Hudson Ave, Chicago, IL 60654, USA",
+"label": "The Hudson, 750, North Hudson Avenue, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.896335,
+"lng": -87.6405383,
+"source": "chicago_property_map_kml"
+},
+"prop_d50454a4d1841760303a": {
+"address": "",
+"label": "The Streeter",
+"lat": 41.8921031,
+"lng": -87.6191022,
+"source": "chicago_property_map_kml"
+},
+"prop_d540f4111a73af9cba12": {
+"address": "",
+"label": "The Kent",
+"lat": 41.9303703,
+"lng": -87.6434249,
+"source": "chicago_property_map_kml"
+},
+"prop_d798ff04d85a2cf23d69": {
+"address": "",
+"label": "Granville Apartments",
+"lat": 41.9956165,
+"lng": -87.6573802,
+"source": "chicago_property_map_kml"
+},
+"prop_d8908d3a0620e3c28ab7": {
+"address": "",
+"label": "Arrive Streeterville",
+"lat": 41.8932746,
+"lng": -87.6187098,
+"source": "chicago_property_map_kml"
+},
+"prop_da23a04a8554cb6f1314": {
+"address": "",
+"label": "The Field's Lofts",
+"lat": 41.9322269,
+"lng": -87.727819,
+"source": "chicago_property_map_kml"
+},
+"prop_daee102071aebd2fcfdc": {
+"address": "",
+"label": "6 Corners Lofts*",
+"lat": 41.9536706,
+"lng": -87.7461446,
+"source": "chicago_property_map_kml"
+},
+"prop_db017659f3d6f0d9a6eb": {
+"address": "",
+"label": "The Edison Apartments",
+"lat": 41.9765438,
+"lng": -87.6553486,
+"source": "chicago_property_map_kml"
+},
+"prop_db910d3653014c7933a0": {
+"address": "",
+"label": "Chestnut Place",
+"lat": 41.8981329,
+"lng": -87.6286042,
+"source": "chicago_property_map_kml"
+},
+"prop_dc4ffdf02810a6864bb7": {
+"address": "",
+"label": "The Glen View",
+"lat": 42.0561155,
+"lng": -87.8220606,
+"source": "chicago_property_map_kml"
+},
+"prop_dc51bfd97ae435f9661e": {
+"address": "",
+"label": "913 W School St",
+"lat": 41.94165,
+"lng": -87.652593,
+"source": "chicago_property_map_kml"
+},
+"prop_dd83919eaecb2f78e9d8": {
+"address": "",
+"label": "The Reed",
+"lat": 41.8722771,
+"lng": -87.6348061,
+"source": "chicago_property_map_kml"
+},
+"prop_dde18fd1585568acc948": {
+"address": "1001 S State St, Chicago, IL 60605, USA",
+"label": "1001 South State, 1001, South State Street, Dearborn Park, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.8701657,
+"lng": -87.6272909,
+"source": "chicago_property_map_kml"
+},
+"prop_de23848b6fd3a2b35cc5": {
+"address": "",
+"label": "Viridian on Sheridan*",
+"lat": 41.9529083,
+"lng": -87.6493447,
+"source": "chicago_property_map_kml"
+},
+"prop_e295a12567723297c409": {
+"address": "",
+"label": "Lathrop",
+"lat": 41.93256,
+"lng": -87.6790534,
+"source": "chicago_property_map_kml"
+},
+"prop_e2c58308fb18d1656a18": {
+"address": "108 W Chicago Ave, Chicago, IL 60610, USA",
+"label": "108, West Chicago Avenue, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8965279,
+"lng": -87.6329581
+},
+"prop_e2f04e55558bdf2f91b0": {
+"address": "",
+"label": "Millie on Michigan",
+"lat": 41.8869919,
+"lng": -87.6250007,
+"source": "chicago_property_map_kml"
+},
+"prop_e31561c904e9218e4af1": {
+"address": "",
+"label": "Spoke",
+"lat": 41.8958959,
+"lng": -87.6530417,
+"source": "chicago_property_map_kml"
+},
+"prop_e33cdf293b6acd60bc60": {
+"address": "",
+"label": "Ashland Manor Apartments",
+"lat": 41.9711438,
+"lng": -87.670188,
+"source": "chicago_property_map_kml"
+},
+"prop_e36199d07d0537816f00": {
+"address": "",
+"label": "The Sally",
+"lat": 41.9751376,
+"lng": -87.6593522,
+"source": "chicago_property_map_kml"
+},
+"prop_e4db32b779c842c1db67": {
+"address": "",
+"label": "1000M Apartments",
+"lat": 41.8700077,
+"lng": -87.6245723,
+"source": "chicago_property_map_kml"
+},
+"prop_e576bffdb32faebf3d26": {
+"address": "",
+"label": "1313 Randolph Street Lofts",
+"lat": 41.8838597,
+"lng": -87.6594231,
+"source": "chicago_property_map_kml"
+},
+"prop_e57d008ad6a400ed23ea": {
+"address": "",
+"label": "The Lydian",
+"lat": 41.874279,
+"lng": -87.6759338,
+"source": "chicago_property_map_kml"
+},
+"prop_e609af7fe71989087e2a": {
+"address": "",
+"label": "North Flats",
+"lat": 41.9104325,
+"lng": -87.6734298,
+"source": "chicago_property_map_kml"
+},
+"prop_e693eec9352e8d42acdf": {
+"address": "",
+"label": "Circa 922",
+"lat": 41.8834366,
+"lng": -87.6505718,
+"source": "chicago_property_map_kml"
+},
+"prop_e7961698004144d9b904": {
+"address": "1035 W Van Buren St, Chicago, IL 60607, USA",
+"label": "Landmark West Loop, 1035, West Van Buren Street, Greektown, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.876345,
+"lng": -87.6536623,
+"source": "chicago_property_map_kml"
+},
+"prop_e79a5d8f35eb2ea63fb3": {
+"address": "",
+"label": "1625 N Milwaukee Ave",
+"lat": 41.9114342,
+"lng": -87.6782989,
+"source": "chicago_property_map_kml"
+},
+"prop_e7ed46081e1167ed98e6": {
+"address": "",
+"label": "Lake & Wells Apartments",
+"lat": 41.8860812,
+"lng": -87.6342223,
+"source": "chicago_property_map_kml"
+},
+"prop_e86e616cfe8fefcd3a40": {
+"address": "640 N Wells St, Chicago, IL 60654, USA",
+"label": "640, North Wells Street, River North, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60654, United States",
+"lat": 41.8937373,
+"lng": -87.6344416,
+"source": "chicago_property_map_kml"
+},
+"prop_e8f59d874a18a67f07cb": {
+"address": "",
+"label": "Marlowe Apartments",
+"lat": 41.8946846,
+"lng": -87.6337364,
+"source": "chicago_property_map_kml"
+},
+"prop_e910bc4855d35b47e3fc": {
+"address": "",
+"label": "Luxe on Chicago Apartments",
+"lat": 41.8962042,
+"lng": -87.6737163,
+"source": "chicago_property_map_kml"
+},
+"prop_e9e7efbd9952f840ece4": {
+"address": "",
+"label": "The Residences at Sawmill Station*",
+"lat": 42.0398518,
+"lng": -87.793851,
+"source": "chicago_property_map_kml"
+},
+"prop_ea866dd9b8e4eec4b7e6": {
+"address": "",
+"label": "Clarendon Shores Apartments",
+"lat": 41.9689428,
+"lng": -87.6503289,
+"source": "chicago_property_map_kml"
+},
+"prop_eaaad368529c69aff3ef": {
+"address": "",
+"label": "Wolcott Court",
+"lat": 41.9689572,
+"lng": -87.6756364,
+"source": "chicago_property_map_kml"
+},
+"prop_eadd436b739786364d07": {
+"address": "",
+"label": "The Covington",
+"lat": 41.9657403,
+"lng": -87.6504617,
+"source": "chicago_property_map_kml"
+},
+"prop_eb45da023ee08410bbbd": {
+"address": "",
+"label": "The Mason",
+"lat": 41.88499,
+"lng": -87.6610562,
+"source": "chicago_property_map_kml"
+},
+"prop_ebc5eff4ddf9012bf8cb": {
+"address": "",
+"label": "Inspire West Town",
+"lat": 41.8937424,
+"lng": -87.656381,
+"source": "chicago_property_map_kml"
+},
+"prop_ebd304add46e344b1dfa": {
+"address": "",
+"label": "The Cooper",
+"lat": 41.8725605,
+"lng": -87.6339106,
+"source": "chicago_property_map_kml"
+},
+"prop_ebd6ba5b743733f12f53": {
+"address": "",
+"label": "1647 N Milwaukee Apartments",
+"lat": 41.9114446,
+"lng": -87.6788313,
+"source": "chicago_property_map_kml"
+},
+"prop_ec16988bae29d3bd93a8": {
+"address": "",
+"label": "Presidential Apartments",
+"lat": 42.0322703,
+"lng": -87.6779149,
+"source": "chicago_property_map_kml"
+},
+"prop_ecd1a2cb5a95d8470818": {
+"address": "",
+"label": "Old Town Park",
+"lat": 41.9022538,
+"lng": -87.6353565,
+"source": "chicago_property_map_kml"
+},
+"prop_ed0b799bcc97e8f83971": {
+"address": "",
+"label": "The Western",
+"lat": 41.9162618,
+"lng": -87.6869361,
+"source": "chicago_property_map_kml"
+},
+"prop_ed5200e8fe16c4a4d690": {
+"address": "",
+"label": "The Chatelaine Apartments",
+"lat": 41.8982146,
+"lng": -87.6212797,
+"source": "chicago_property_map_kml"
+},
+"prop_ef22f6f8911698a0e04b": {
+"address": "900 S Clark St, Chicago, IL 60605, USA",
+"label": "AMLI 900, 900, South Clark Street, Dearborn Park, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.8704455,
+"lng": -87.6310104,
+"source": "chicago_property_map_kml"
+},
+"prop_ef6ba70f025ee3f7935e": {
+"address": "",
+"label": "The Pelham",
+"lat": 41.9202671,
+"lng": -87.6375214,
+"source": "chicago_property_map_kml"
+},
+"prop_f08ab383c4cd08d36cbe": {
+"address": "",
+"label": "500 Lake Shore Drive Luxury Apartments",
+"lat": 41.8916056,
+"lng": -87.6150473,
+"source": "chicago_property_map_kml"
+},
+"prop_f1b0e955c0202acf9a7e": {
+"address": "8 E 9th St, Chicago, IL 60605, USA",
+"label": "Astoria Tower, 8, East 9th Street, Dearborn Park, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.8708117,
+"lng": -87.6270875
+},
+"prop_f1d8cca500ef068b88c8": {
+"address": "765 W Adams St, Chicago, IL 60661, USA",
+"label": "Arkadia Tower, 765, West Adams Street, Greektown, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+"lat": 41.8789151,
+"lng": -87.6464873,
+"source": "chicago_property_map_kml"
+},
+"prop_f1e15195ef4010c2ddc3": {
+"address": "",
+"label": "Cassidy on Canal",
+"lat": 41.8886297,
+"lng": -87.6402552,
+"source": "chicago_property_map_kml"
+},
+"prop_f2192ee8b0dfc2bbad41": {
+"address": "",
+"label": "The Apartments at Lincoln Common",
+"lat": 41.9251215,
+"lng": -87.6474751,
+"source": "chicago_property_map_kml"
+},
+"prop_f29cbc6735b86f4a28f5": {
+"address": "",
+"label": "Wilson Manor Apartments",
+"lat": 41.9651779,
+"lng": -87.6864322,
+"source": "chicago_property_map_kml"
+},
+"prop_f3372a35f588193a45a7": {
+"address": "",
+"label": "The Oliver on LaSalle Apartments*",
+"lat": 41.9032482,
+"lng": -87.6337132,
+"source": "chicago_property_map_kml"
+},
+"prop_f407118acf12255be0a3": {
+"address": "20 N Aberdeen St, Chicago, IL 60607, USA",
+"label": "The Aberdeen, 20-22, North Aberdeen Street, West Loop, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60607, United States",
+"lat": 41.8827974,
+"lng": -87.6545794,
+"source": "chicago_property_map_kml"
+},
+"prop_f408a658738dcc06de2d": {
+"address": "",
+"label": "The Henry - Ravenswood",
+"lat": 41.9611572,
+"lng": -87.6756308,
+"source": "chicago_property_map_kml"
+},
+"prop_f44c5f9d9cb0fc7a51ae": {
+"address": "",
+"label": "73 East Lake",
+"lat": 41.885446,
+"lng": -87.6253909,
+"source": "chicago_property_map_kml"
+},
+"prop_f5b78a8e9ab39d6a39ad": {
+"address": "",
+"label": "1621 S Carpenter Apartments",
+"lat": 41.8592258,
+"lng": -87.6531829,
+"source": "chicago_property_map_kml"
+},
+"prop_f64ee23198f70ffe03a6": {
+"address": "",
+"label": "The Raven Apartments*",
+"lat": 41.9680648,
+"lng": -87.6750838,
+"source": "chicago_property_map_kml"
+},
+"prop_f6573e70585eb6afb385": {
+"address": "",
+"label": "Dakin Court",
+"lat": 41.9539752,
+"lng": -87.6528061,
+"source": "chicago_property_map_kml"
+},
+"prop_f86d7c0a81b88dd7df38": {
+"address": "",
+"label": "The Bryn",
+"lat": 41.9839704,
+"lng": -87.655453,
+"source": "chicago_property_map_kml"
+},
+"prop_f8c1aec5c0eaabcab139": {
+"address": "",
+"label": "Central Park East",
+"lat": 42.0660641,
+"lng": -87.964415,
+"source": "chicago_property_map_kml"
+},
+"prop_f97addde6c16a67554e4": {
+"address": "",
+"label": "Solverre",
+"lat": 41.9659606,
+"lng": -87.6492544,
+"source": "chicago_property_map_kml"
+},
+"prop_f9dae74bb60d9798652f": {
+"address": "",
+"label": "1325 N Wells*",
+"lat": 41.906511,
+"lng": -87.6341902,
+"source": "chicago_property_map_kml"
+},
+"prop_fa186589424230d899e8": {
+"address": "",
+"label": "Element at Veridian",
+"lat": 42.0682487,
+"lng": -88.0549774,
+"source": "chicago_property_map_kml"
+},
+"prop_fa9431b541723d51dcab": {
+"address": "",
+"label": "Carol Stream Crossing",
+"lat": 41.8918041,
+"lng": -88.1019417,
+"source": "chicago_property_map_kml"
+},
+"prop_fc006244ee68fe730e2e": {
+"address": "",
+"label": "330 S Wells Apartments",
+"lat": 41.877106,
+"lng": -87.6339043,
+"source": "chicago_property_map_kml"
+},
+"prop_fc7358b26f440d291480": {
+"address": "1140 S Wabash Ave, Chicago, IL 60605, USA",
+"label": "1140, South Wabash Avenue, Dearborn Park, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60605, United States",
+"lat": 41.8677223,
+"lng": -87.627223,
+"source": "chicago_property_map_kml"
+},
+"prop_fc76811da55459ba6824": {
+"address": "",
+"label": "The Milwood",
+"lat": 41.9077197,
+"lng": -87.6736045,
+"source": "chicago_property_map_kml"
+},
+"prop_fce50f1ef5c252a82376": {
+"address": "",
+"label": "Shoreland Apartments",
+"lat": 41.7959948,
+"lng": -87.5814788,
+"source": "chicago_property_map_kml"
+},
+"prop_fd9a2bb7186a0c63879d": {
+"address": "",
+"label": "The District @ Sheridan",
+"lat": 41.9830006,
+"lng": -87.6556691,
+"source": "chicago_property_map_kml"
+},
+"prop_fdeac6b8996c3f5568fd": {
+"address": "",
+"label": "The Belden-Stratford*",
+"lat": 41.9242161,
+"lng": -87.6370407,
+"source": "chicago_property_map_kml"
+},
+"prop_fea2de1d94c45c14eebf": {
+"address": "",
+"label": "The Vivian",
+"lat": 42.0058605,
+"lng": -87.6607301,
+"source": "chicago_property_map_kml"
+},
+"prop_fef5d72dca37ec581be2": {
+"address": "",
+"label": "1510 W Division St",
+"lat": 41.9035511,
+"lng": -87.6656187,
+"source": "chicago_property_map_kml"
+},
+"prop_ff1b629b57b933afdb62": {
+"address": "215 W Washington St, Chicago, IL 60606, USA",
+"label": "215, West Washington Street, Financial District, Loop, Chicago, South Chicago Township, Cook County, Illinois, 60606, United States",
+"lat": 41.8826347,
+"lng": -87.63463,
+"source": "chicago_property_map_kml"
+},
+"prop_ff4bac50d7ef10f6e2ab": {
+"address": "",
+"label": "Atwater Apartments",
+"lat": 41.8922427,
+"lng": -87.6179087,
+"source": "chicago_property_map_kml"
+},
+"prop_ffc44b10d87f84ec025b": {
+"address": "545 N McClurg Ct, Chicago, IL 60611, USA",
+"label": "545, North McClurg Court, Streeterville, Near North Side, Chicago, North Chicago Township, Cook County, Illinois, 60611, United States",
+"lat": 41.8921765,
+"lng": -87.6171688,
+"source": "chicago_property_map_kml"
+},
+"prop_fff6bc0191d645972fa5": {
+"address": "",
+"label": "North Water Apartments",
+"lat": 41.8897136,
+"lng": -87.6188114,
+"source": "chicago_property_map_kml"
+}
+}

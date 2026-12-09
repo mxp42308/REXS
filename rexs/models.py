@@ -36,6 +36,8 @@ class Budget(Model):
     flexibility_needs_review: bool = True
     basis: Literal['base', 'total_monthly', 'unspecified'] = 'unspecified'
     basis_needs_review: bool = True
+    # Extra dollars above the stated maximum. None means exact maximum — no hidden slack.
+    tolerance: float | None = Field(default=None, ge=0)
 
 
 class MoveIn(Model):
@@ -100,7 +102,7 @@ class SearchCriteria(Model):
     locations: list[Location]
     requirements: list[Requirement]
     features: list[Feature]
-    laundry: Literal['in_unit_required', 'shared_acceptable', 'no_preference', 'unspecified']
+    laundry: Literal['in_unit_required', 'in_unit_preferred', 'shared_acceptable', 'no_preference', 'unspecified']
     laundry_needs_review: bool
     scoring_policy: dict[str, Any]
     review_notes: list[str]
@@ -119,8 +121,23 @@ class ScoreInput(Model):
     assessments: list[Assessment]
 
 
-class SearchRequest(Model):
+class ScanInventoryInput(Model):
     criteria: SearchCriteria
-    mode: Literal['CLIENT_READY', 'INTERNAL_REVIEW'] = 'INTERNAL_REVIEW'
-    limit: int | None = Field(default=None, ge=1, le=2000)
-    offset: int = Field(default=0, ge=0)
+    # Batch size for progressive full-shortlist scans (UI loops until done).
+    property_limit: int = Field(default=8, ge=1, le=40)
+    property_offset: int = Field(default=0, ge=0, le=5000)
+
+
+class ScanJobInput(Model):
+    criteria: SearchCriteria
+    # None = full shortlist. Cap keeps accidental huge runs bounded.
+    property_limit: int | None = Field(default=None, ge=1, le=5000)
+
+
+class GeocodeInput(Model):
+    addresses: list[str] = Field(default_factory=list, max_length=40)
+
+
+class ExportXlsxInput(Model):
+    model_config = ConfigDict(extra='allow', allow_inf_nan=False)
+    matches: list[dict[str, Any]] = Field(default_factory=list)

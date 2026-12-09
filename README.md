@@ -1,114 +1,99 @@
 # REXS
 
-A simple, one-field interface for turning apartment discovery-call notes into
-source-linked search criteria using Typesafe Jev.
+REXS turns apartment discovery-call notes into search criteria, prioritizes a
+Chicagoland property registry, scans property inventory, and exports results.
+FastAPI serves the API and the browser interface from one Python process.
 
-## Current capabilities
+## What works
 
-Paste a blurb and choose **Create search brief**. The backend identifies candidate
-amounts, dates, unit types, and place names in the source. Jev chooses among those
-candidates and judges priorities using `Choice` and `Score`. Python validates the
-answers and assembles typed JSON. The page displays budget, timing, unit options,
-location, preferences, source statements, and review notes. Download the JSON for
-the research workflow.
+- Interpret notes with Typesafe Jev into typed, source-linked criteria.
+- Browse the supplied property registry and neighborhood map.
+- Scan inventory with local Playwright Chromium or the optional TinyFish backend.
+- Follow scan progress, cancel a scan, and export results to Excel or JSON.
+- Host a private instance behind HTTPS with a shared password.
 
-This version implements brief interpretation, preference scoring, and an audited
-official-site inventory crawl. The crawler follows inventory, exact-unit,
-amenities, features, FAQ, and parking links; parses embedded inventory and visible
-RentCafe-style tables; enriches promising units; and reports parser/fetch/coverage
-gaps separately from empty inventory. Results are internal-review leads, not
-confirmed affordability. It does not discover every missing official website,
-render JavaScript-only inventory, or write Craft documents.
+Inventory results are observations that need source verification. Partial,
+blocked, and unverified results are distinct from verified empty inventory.
+Craft publishing and automatic discovery of missing property websites are not
+implemented. See the [inventory validation record](docs/inventory-validation.md)
+for the remaining live-source checks.
 
-## Setup and run
+## Run locally
 
-Requires Python 3.12+ and `uv`. In this cloud environment:
-
-```sh
-cd /workspace/REXS
-bash scripts/install.sh
-bash scripts/start.sh
-```
-
-The app binds to loopback port 8000. Cloud onboarding does not support a browser
-preview link; local HTTP requests can validate the running app.
-
-### On your own computer (Mac, Windows, or Linux)
-
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), extract the
-project archive, and open a terminal in its `REXS` folder. These commands use the
-same project paths on each operating system:
+Install Python 3.12+ and [uv](https://docs.astral.sh/uv/getting-started/installation/).
+Clone your repository or extract its archive, then run these commands from the
+project root:
 
 ```sh
 uv sync --locked --python 3.12
-uv run python scripts/run_local.py --prompt-key
+uv run --locked playwright install chromium
+cp .env.example .env
+uv run --locked python scripts/run_local.py
 ```
 
-`uv` can install Python 3.12 if needed. The launcher asks for your Jev API key in a
-hidden terminal prompt, keeps it only in the server process, and starts the app.
-Open `http://127.0.0.1:8000` in your local browser. Leave the terminal running;
-Ctrl+C stops the server. If the port is occupied, add `--port 8001` and use that
-port in your browser. Do not double-click the HTML file; the Python backend serves
-the UI and handles Jev calls.
+On Windows, copy `.env.example` to `.env` with your file manager. On Linux,
+install Chromium's system dependencies with
+`uv run --locked playwright install --with-deps chromium`.
 
-To view the interface without a key, omit `--prompt-key`:
+Open <http://127.0.0.1:8000>. Keep the terminal running. Use `--port 8001`
+if port 8000 is occupied. The local launcher loads `.env` without overriding
+existing environment variables. The UI and registry work without API keys.
+
+Set `TYPESAFE_API_KEY` in `.env` to interpret notes. Alternatively, run
+`uv run --locked python scripts/run_local.py --prompt-key` to enter the key
+without saving it. Interpretation sends notes to Typesafe and consumes credits.
+The default inventory backend uses local Chromium. TinyFish requires
+`INVENTORY_BACKEND=tinyfish` and `TINYFISH_API_KEY`.
+
+The included registry works without reimporting the source workbook.
+`bash scripts/install.sh` installs dependencies and Chromium, then rebuilds the
+registry. That script and `scripts/start.sh` share `.playwright-browsers`.
+Use both scripts together if choosing that browser location.
+
+## Host a private instance
+
+Follow [Deploy REXS on a Linux server](docs/deployment.md) for the Caddy and
+systemd setup. Hosting requires a domain, HTTPS, a password, writable data
+storage, and one application worker.
+
+Scan jobs and login sessions live in process memory. A restart ends active jobs
+and signs users out. Disk caches survive if the data directory survives.
+This deployment is intended for a trusted group sharing one password. It has
+no per-user accounts or job isolation.
+
+## Verify changes
 
 ```sh
-uv run python scripts/run_local.py
+uv run --locked pytest -q
 ```
 
-The UI and property-registry API work without a key; interpreting a new blurb
-requires a working Jev key. Use **Try an example**, then **Create search brief**
-to exercise interpretation. This sends notes to Typesafe and consumes API credits.
-Review the criteria, pending details, and property queue, and download the JSON.
-Craft publishing is not implemented. Live search is deterministic HTML research;
-rendered-only widgets remain explicit unsupported-parser findings.
+The GitHub Actions workflow runs these tests on Python 3.12 and checks the
+release archive. Tests use fixtures and mocked providers. They do not establish
+live Jev access or inventory accuracy.
 
-In a second terminal in the same folder, run the automated checks:
+For the browser smoke check, start a separate app on port 8000 without hosted
+mode, then run:
 
 ```sh
-uv run pytest -q
+uv run --locked python scripts/browser_smoke.py
 ```
 
-They use mocked Jev responses and do not charge credits. Optional browser checks:
+The smoke check uses fixture interpretation and the real registry. It checks
+rendering, downloads, mobile layout, and source-text handling. It is separate
+from the automated unit-test workflow.
 
-```sh
-uv run playwright install chromium
-uv run python scripts/browser_smoke.py
-```
+To verify Jev access after setting credentials, run
+`uv run --locked --env-file .env python scripts/check_jev.py`. This sends a synthetic brief and
+consumes API credits. Use the [inventory deployment gate](docs/inventory-validation.md#deployment-gate)
+to check browser launch and outbound connectivity on the hosting server.
 
-Keep the app running on port 8000 for browser checks. The script uses system
-Chromium when available, otherwise the Playwright browser installed above. You
-can set `REXS_CHROMIUM_PATH` to another installed Chromium executable. These checks
-use mocked Jev interpretation and the real property registry, not live AI output.
+## Package and share
 
-Each cloud task already has an isolated environment. Use this existing checkout;
-do not create a Git worktree unless explicitly requested.
-
-### Typesafe credentials
-
-In environment settings, supply the `TYPESAFE_API_KEY` secret and allow HTTPS to
-`api.typesafe.ai`. `docs.typesafe.ai` is included for documentation access. Review
-and save the draft, then publish through the environment UI when ready. Draft
-saving alone does not inject credentials or update runtime network policy.
-
-The server reads the injected environment variable. It never requests keys through
-the page, writes them to files, or sends them back to the browser. `.env.example`
-is a reference only; the app does not load `.env` automatically. For local use,
-provide the key through your shell/secret manager. Keep SDK debug logging off for
-client notes. The SDK destination is fixed to `https://api.typesafe.ai`.
-
-A configured key is not proof of working API access. Run the live check after
-secure setup:
-
-```sh
-cd /workspace/REXS
-.venv/bin/python scripts/check_jev.py
-```
-
-This sends a synthetic brief to Jev and spends a small amount of API usage. It
-checks flexible rent, alternative unit types, and shared laundry interpretation.
-Semantic live checks have not been run without credentials.
+Run `sh scripts/package_safe.sh` to create a distribution archive beside the
+project. It includes `.env.example` and excludes environment secrets, runtime
+caches, browser binaries, and local audit files. The archive includes the supplied
+property dataset. Review that dataset before sharing the repository or archive.
+No project license has been selected in this copy.
 
 ## Data and safeguards
 
@@ -131,11 +116,12 @@ Semantic live checks have not been run without credentials.
   nonfinite numbers, and out-of-range scores. Requests have limits on notes,
   sentence/candidate counts, batches, concurrent briefs, timeout, and retries.
 - The app keeps notes in browser memory until refresh or replacement and sends
-  them to Typesafe on submission. It does not persist notes server-side. Download
-  is explicit. Typesafe's own retention policy is separate.
+  them to Typesafe on submission. Scan jobs retain criteria in server memory.
+  Creating a new scan prunes expired jobs. A process restart clears all jobs.
+  Downloads are explicit. Typesafe's own retention policy is separate.
 - The development server binds locally, accepts same-origin requests, validates
-  host headers, and renders source text as text. A public deployment would need
-  its own authentication and hosting configuration.
+  host headers, and renders source text as text. Hosted mode adds a shared-password
+  gate. See [deployment instructions](docs/deployment.md).
 
 ## APIs
 
@@ -157,7 +143,6 @@ pricing, availability, identity, and requirement checks belong in handoff valida
 ## Validation
 
 ```sh
-cd /workspace/REXS
 .venv/bin/python -m pytest -q
 .venv/bin/python scripts/browser_smoke.py
 .venv/bin/python scripts/apartment_pipeline.py validate \
@@ -165,9 +150,9 @@ cd /workspace/REXS
   --schema schemas/apartment-handoff.schema.json
 ```
 
-The browser check requires a running app and Chromium; cloud Chromium is available
-at `/usr/bin/chromium`. Tests use explicitly identified fixtures and a mocked SDK
-transport; they do not validate live Jev quality or charge credits. The browser
+The browser check requires a running app on port 8000 and installed Chromium.
+Set `REXS_CHROMIUM_PATH` to select a specific executable. Tests use explicitly
+identified fixtures and a mocked SDK transport; they do not validate live Jev quality or charge credits. The browser
 check covers the real missing-key path, mocked results, JSON download, safe text
 rendering, mobile layout, and stale-result clearing.
 
@@ -182,52 +167,6 @@ For saved HTML extraction:
 An extraction is observations, not a verified client match. Use the explicit
 schema argument for handoff validation because the original script is retained
 unchanged and the schema lives in `schemas/`.
-
-For the supplied historical normalized benchmark:
-
-```sh
-uv run python scripts/replay_search_benchmark.py \
-  /path/to/cursor-search-replay-benchmark.json --strict \
-  --out /tmp/rexs-replay-report.json
-```
-
-This checks policy decisions across all historical observations without fetching
-today's websites. The benchmark contains no raw HTML, so this command cannot test
-HTTP retrieval or DOM extraction and never imports the two supplemental records
-as current inventory.
-
-### Respectful crawl policy
-
-Live research uses an identifiable `REXSResearchBot` user agent, checks and caches
-`robots.txt`, spaces requests to the same host, honors `Retry-After`, performs at
-most one bounded retry for transient failures, and pauses a host after repeated
-failures. Responses are cached briefly and revalidated when validators are
-available. Discovery stays on the property domain or a small allowlist of directly
-linked leasing providers. CAPTCHA, explicit denial, and unrelated external links
-are never bypassed.
-
-Optional environment controls:
-
-```sh
-REXS_USER_AGENT='REXSResearchBot/0.1 (contact: you@example.com)'
-REXS_MIN_HOST_INTERVAL_SECONDS=1.5
-REXS_HTTP_CACHE_TTL_SECONDS=300
-REXS_NEARBY_LOCATION_MILES=0.75
-```
-
-Use a real monitored contact in the user agent for sustained operation. Increasing
-speed can increase load and block risk; the defaults favor respectful access.
-
-### Chicago neighborhood edges
-
-Exact spreadsheet neighborhood labels remain the primary location evidence.
-For common north-side Chicago neighborhoods, the search also uses the numbered
-street grid and stable cross streets to include properties inside or within 0.75
-miles of the requested north/south boundary. For example, a Lincoln Park-labeled
-property at 2555 N Clark can appear as a Lakeview edge result, while a property
-farther south will not. Cards retain the spreadsheet label and explain the edge
-reason; they are never silently relabeled. If Jev identifies the location wording
-as explicitly required, nearby expansion is disabled.
 
 ## Repository layout
 
@@ -281,7 +220,6 @@ properties as available units or confirmed client matches.
 Rebuild from the preserved source with:
 
 ```sh
-cd /workspace/REXS
 .venv/bin/python scripts/import_properties.py
 ```
 
@@ -290,3 +228,37 @@ unsupported sheet headers rather than silently skipping them. Source duplicates
 remain separate rows with a shared identity group; different properties on the
 same management website are never merged. Updating this spreadsheet does not
 refresh live apartment availability.
+
+### Verified inventory feeds
+
+Set `REXS_INVENTORY_SOURCES` to a JSON object keyed by REXS property ID. Each
+value is an array whose first entry is the authorized HTTPS inventory endpoint.
+Additional entries explicitly approve redirect destinations for that property.
+The endpoint must return the same property ID and a complete list of available
+units in a single JSON response.
+
+```json
+{
+  "property_id": "property-id",
+  "complete": true,
+  "units": [
+    {"unit_number": "301", "bedrooms": 1, "rent_min": 2100, "availability": "Now"}
+  ]
+}
+```
+
+An empty `units` array with `complete: true` records verified zero availability.
+Each search checks its shortlisted properties live. The browser path can follow
+availability listings, floor-plan details and pagination within its property
+budget. Saved inventory is excluded from matching and budget filters. The
+results list and JSON export include the run's per-property outcomes. The JSON
+also includes visited source URLs and unit price and availability evidence with
+observation timestamps.
+A provider feed must be verified before adding it
+to the configuration.
+
+For a browser-rendered property with known required inventory requests, set
+`REXS_BROWSER_INVENTORY_RESPONSES` to a JSON map of property IDs to exact
+XHR or fetch URLs. The scraper checks that those responses arrive, return HTTP
+200, and contain content without a recognized challenge. Browser results still
+require independent property and pagination validation to establish completeness.

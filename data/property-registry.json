@@ -48780,10 +48780,10 @@
       "city_from_address": "Chicago",
       "state_from_address": "IL",
       "address": "63 E Lake St, Chicago, IL 60601, USA",
-      "website_url": "https://www.63elake.com/",
-      "website_canonical": "https://www.63elake.com/",
+      "website_url": "https://63elake.com/",
+      "website_canonical": "https://63elake.com/",
       "website_candidates": [
-        "https://www.63elake.com/"
+        "https://63elake.com/"
       ],
       "maps_url": "https://maps.google.com/?cid=15156091251605109652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "status": "unverified_property",

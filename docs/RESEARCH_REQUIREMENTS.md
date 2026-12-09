@@ -31,11 +31,8 @@ Decision rules:
 - Recheck candidate availability before presenting it as a match. Never imply an
   inventory hold or guaranteed availability.
 
-The property registry is only the source of buildings to research. The live
-research crawl now fetches deterministic HTML, follows inventory and exact-unit
-links, and records unsupported or unreadable sources separately from empty
-inventory. It does not render JavaScript-only widgets or make incomplete pricing
-and availability evidence conclusive. A preference score cannot verify
+The property registry is only the source of buildings to research. This version
+does not yet fetch live apartment inventory. A preference score cannot verify
 availability. Use the existing handoff contract/validator for researched units;
 if client deadline/window semantics require extending that contract, make that
 change explicitly before producing confirmed matches.

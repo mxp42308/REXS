@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal parking map · REXS</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/vendor/leaflet.css">
+  <link rel="stylesheet" href="/static/parking.css">
+  <script src="/static/vendor/leaflet.js" defer></script>
+  <script src="/static/parking.js" defer></script>
+</head>
+<body>
+  <header class="bar parking-bar"><a class="logo parking-nav" href="/">REXS</a><a class="parking-nav" href="/">[ apartment search ]</a></header>
+  <main class="parking-page">
+    <h1 class="frame">+-- personal parking map --+</h1>
+    <div class="parking-layout">
+      <aside class="parking-panel">
+        <form id="address-form">
+          <label for="address">Building address</label>
+          <input id="address" maxlength="180" required placeholder="1060 W Addison St, Chicago" autocomplete="street-address">
+          <button class="go">Add address</button>
+        </form>
+        <p id="address-status" role="status"></p>
+        <ul id="addresses" aria-label="Saved addresses"></ul>
+        <fieldset>
+          <legend>Parking window</legend>
+          <label for="arrival">Arrival</label><input id="arrival" type="datetime-local" step="1800" required>
+          <label for="departure">Departure</label><input id="departure" type="datetime-local" step="1800" required>
+          <small>Chicago local time</small>
+        </fieldset>
+        <p id="window-status" role="status"></p>
+        <a id="provider" class="parking-nav" target="_blank" rel="noopener noreferrer" hidden>Check this address on SpotAngels -&gt;</a>
+        <p id="coverage" role="status"></p>
+      </aside>
+      <section class="parking-view" aria-label="Parking map">
+        <div id="view-switch" aria-label="Choose map view" hidden>
+          <button type="button" class="ghost" id="show-provider">SpotAngels street map</button>
+          <button type="button" class="ghost" id="show-personal">My homes &amp; marked curbs</button>
+        </div>
+        <div id="provider-view" hidden><iframe id="provider-frame" title="SpotAngels parking near the selected home" referrerpolicy="no-referrer"></iframe></div>
+        <div id="personal-view">
+        <div id="map" aria-label="Map of homes and confirmed free curb segments"></div>
+        <div class="map-caption"><span><b class="pin-key"></b> Home</span><span><b class="curb-key"></b> Free for the selected window</span></div>
+        <p id="tile-status" role="status"></p>
+        <div id="street-tools" hidden>
+          <button class="ghost" id="start-line">Mark a free curb</button>
+          <button class="ghost" id="print-map">Print client map</button>
+          <form id="line-form" hidden>
+            <label for="street">Street, block and side</label>
+            <input id="street" required maxlength="140" placeholder="Street name, cross streets, north side">
+            <p>After checking SpotAngels for this window, click along the free side of the block on the map. Add at least two points.</p>
+            <div class="line-buttons"><button id="save-line" class="go" disabled>Save checked curb</button><button id="undo-point" class="ghost" type="button">Undo point</button><button id="cancel-line" class="ghost" type="button">Cancel</button></div>
+          </form>
+        </div>
+        <ul id="curbs" aria-label="Free curbs for this parking window"></ul>
+        </div>
+      </section>
+    </div>
+    <p class="parking-note">Saved on this browser. Street signs and temporary restrictions apply. A free curb does not guarantee an open space.</p>
+  </main>
+</body>
+</html>
